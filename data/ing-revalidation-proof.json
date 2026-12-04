@@ -407,9 +407,9 @@
   "resolutionComplete": false,
   "coverageVerificationComplete": false,
   "verificationComplete": false,
-  "lastRun": "2026-12-03T16:44:33+00:00",
-  "lastAuditRef": "data/revalidation-audits/20261203T164433Z.json",
-  "lastAuditSha256": "66737f88a2503a34726c169defb015ed12e050aae0020d00ae45f3dfea69117e",
+  "lastRun": "2026-12-04T07:18:06+00:00",
+  "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+  "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101",
   "results": [
     {
       "id": "MASTER-0016",
@@ -8112,17 +8112,17 @@
         "https://search.shopping.naver.com/catalog/59985722145",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000821272457&siteNo=6001&salestrNo=2037"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F59985722145",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F59985722145",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-173",
@@ -8135,17 +8135,17 @@
         "https://www.safetykorea.kr/release/certSearch",
         "https://www.mistland.io/2025/11/blog-post_26.html"
       ],
-      "reason": "2026-11-30 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://posty.kr/products/171004794",
+      "reason": "2026-12-04 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://posty.kr/products/171004794",
       "errors": [
         "age_basis"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-176",
@@ -8159,17 +8159,17 @@
         "https://search.danawa.com/dsearch.php?query=%EA%B1%B8%EC%9D%8C%EB%A7%88+%EB%B6%95%EB%B6%95%EC%B9%B4",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000768000882&siteNo=6001&salestrNo=6005"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://construction.danawa.com/?query=%EA%B1%B8%EC%9D%8C%EB%A7%88+%EB%B6%95%EB%B6%95%EC%B9%B4",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://construction.danawa.com/?query=%EA%B1%B8%EC%9D%8C%EB%A7%88+%EB%B6%95%EB%B6%95%EC%B9%B4",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-177",
@@ -8183,38 +8183,38 @@
         "https://prod.danawa.com/info/?pcode=26615174",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000432592682&siteNo=6001&salestrNo=6005"
       ],
-      "reason": "2026-11-30 구매 가능한 개별 판매 페이지와 연령 근거는 확인했으나 판매 페이지에서 동일 제품 KC 번호를 확인하지 못해 보류한다. https://price.enuri.com/catalog/45038645",
+      "reason": "2026-12-04 구매 가능한 개별 판매 페이지와 연령 근거는 확인했으나 판매 페이지에서 동일 제품 KC 번호를 확인하지 못해 보류한다. https://price.enuri.com/catalog/45038645",
       "errors": [
         "kc_number_on_sales_page"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-178",
       "finalDecision": "보류",
       "resolved": false,
-      "checked": true,
-      "changed": true,
+      "checked": false,
+      "changed": false,
       "directEvidenceUrls": [
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000432593295&siteNo=6001&salestrNo=6005"
       ],
       "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://emart.ssg.com/item/itemView.ssg?itemId=1000432593295&siteNo=6001&salestrNo=6005",
       "errors": [
-        "sale_inactive"
+        "all_sales_urls_unreachable"
       ],
       "checkedAt": "2026-11-30",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-179",
@@ -8226,17 +8226,17 @@
         "https://www.modoo-deal.com/products/1154418",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000432593203&siteNo=6001&salestrNo=6005"
       ],
-      "reason": "2026-11-30 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.modoo-deal.com/products/1154418",
+      "reason": "2026-12-04 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.modoo-deal.com/products/1154418",
       "errors": [
         "age_basis"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-180",
@@ -8249,17 +8249,17 @@
         "https://search.shopping.naver.com/catalog/50470678953",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000432592897&siteNo=6001&salestrNo=6005"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F50470678953",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F50470678953",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-183",
@@ -8274,17 +8274,17 @@
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000553278635&siteNo=6001&salestrNo=6005",
         "https://prod.danawa.com/info/?pcode=25072082"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://construction.danawa.com/?code=21330689",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://construction.danawa.com/?code=21330689",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-184",
@@ -8297,17 +8297,17 @@
         "https://search.shopping.naver.com/catalog/60760785826",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000553278640&siteNo=6001&salestrNo=6005"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F60760785826",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F60760785826",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-185",
@@ -8319,39 +8319,39 @@
         "https://www.wrapuppro.com/partner/view/srch_Hh6Z6fSczyNqCN1",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000624864151&siteNo=6001&salestrNo=6005"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.wrapuppro.com/partner/view/srch_Hh6Z6fSczyNqCN1",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.wrapuppro.com/partner/view/srch_Hh6Z6fSczyNqCN1",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-187",
       "finalDecision": "보류",
       "resolved": false,
-      "checked": true,
-      "changed": true,
+      "checked": false,
+      "changed": false,
       "directEvidenceUrls": [
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000536882202&siteNo=6001&salestrNo=6005",
         "https://www.11st.co.kr/products/2472151537"
       ],
       "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://emart.ssg.com/item/itemView.ssg?itemId=1000536882202&siteNo=6001&salestrNo=6005",
       "errors": [
-        "sale_inactive"
+        "all_sales_urls_unreachable"
       ],
       "checkedAt": "2026-11-30",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-190",
@@ -8364,17 +8364,17 @@
         "https://search.shopping.naver.com/catalog/91281648740",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000818857737&siteNo=6001&salestrNo=2037"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F91281648740",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F91281648740",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-192",
@@ -8387,38 +8387,38 @@
         "https://search.shopping.naver.com/catalog/61247822322",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000532562315&siteNo=6001&salestrNo=6005"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F61247822322",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F61247822322",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-194",
       "finalDecision": "보류",
       "resolved": false,
-      "checked": true,
-      "changed": true,
+      "checked": false,
+      "changed": false,
       "directEvidenceUrls": [
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000818370816&siteNo=6001&salestrNo=2037"
       ],
       "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://emart.ssg.com/item/itemView.ssg?itemId=1000818370816&siteNo=6001&salestrNo=2037",
       "errors": [
-        "sale_inactive"
+        "all_sales_urls_unreachable"
       ],
       "checkedAt": "2026-11-30",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-195",
@@ -8431,17 +8431,17 @@
         "https://search.shopping.naver.com/catalog/60002144427",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000821272532&siteNo=6001&salestrNo=2037"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F60002144427",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F60002144427",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-197",
@@ -8454,17 +8454,17 @@
         "https://search.shopping.naver.com/catalog/85149163334",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000524531304&siteNo=6001&salestrNo=6005"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F85149163334",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F85149163334",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-198",
@@ -8477,17 +8477,17 @@
         "https://search.shopping.naver.com/catalog/62150797946",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000524531342&siteNo=6001&salestrNo=6005"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F62150797946",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F62150797946",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-199",
@@ -8500,17 +8500,17 @@
         "https://search.shopping.naver.com/catalog/89905456477",
         "https://papachart.com/?page_id=53&board_page=17&vid=19264"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F89905456477",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F89905456477",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0039",
@@ -8524,17 +8524,17 @@
         "https://conyhub.kr/products/165649/",
         "https://conyhub.kr/products/165649"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F80453014331",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F80453014331",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0047",
@@ -8546,17 +8546,17 @@
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F59702388500",
         "https://search.shopping.naver.com/catalog/59702388500"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F59702388500",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F59702388500",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0068",
@@ -8567,17 +8567,17 @@
       "directEvidenceUrls": [
         "https://www.wrapuppro.com/partner/view/srch_2dUpH23Qhtw5Jgd"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.wrapuppro.com/partner/view/srch_2dUpH23Qhtw5Jgd",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.wrapuppro.com/partner/view/srch_2dUpH23Qhtw5Jgd",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0080",
@@ -8589,17 +8589,17 @@
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F49940435998",
         "https://search.shopping.naver.com/catalog/49940435998"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F49940435998",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F49940435998",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0084",
@@ -8611,17 +8611,17 @@
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F61472197626",
         "https://search.shopping.naver.com/catalog/61472197626"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F61472197626",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F61472197626",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0088",
@@ -8633,17 +8633,17 @@
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F54551840742",
         "https://search.shopping.naver.com/catalog/54551840742"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F54551840742",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F54551840742",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0102",
@@ -8655,17 +8655,17 @@
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F61273697727",
         "https://search.shopping.naver.com/catalog/61273697727"
       ],
-      "reason": "2026-11-30 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F61273697727",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F61273697727",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-11-30",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261130T222846Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261130T222846Z.json",
-      "lastAuditSha256": "e49f8862be5a79585910f70346f198fe4b010e804d6af72d576ec20f69306c0c"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0104",
@@ -8685,10 +8685,10 @@
       "checkedAt": "2026-11-28",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0109",
@@ -8702,17 +8702,17 @@
         "https://search.shopping.naver.com/catalog/61885099472",
         "https://search.shopping.naver.com/catalog/88561545099"
       ],
-      "reason": "2026-12-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F61885099472",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F61885099472",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0116",
@@ -8724,17 +8724,17 @@
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F90685564997",
         "https://search.shopping.naver.com/catalog/90685564997"
       ],
-      "reason": "2026-12-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F90685564997",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F90685564997",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0138",
@@ -8749,17 +8749,17 @@
         "https://angemom.com/",
         "https://www.kurly.com/goods/1001396453"
       ],
-      "reason": "2026-12-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://angemall.com/product/%EC%95%99%EC%A5%AC-%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EC%B9%98%EB%B0%9C%EA%B8%B0-%EC%84%B8%ED%8A%B8/2056/",
+      "reason": "2026-12-04 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://angemall.com/product/%EC%95%99%EC%A5%AC-%EB%B2%A0%EC%8A%A4%ED%8A%B8-%EC%B9%98%EB%B0%9C%EA%B8%B0-%EC%84%B8%ED%8A%B8/2056/",
       "errors": [
         "age_basis"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0140",
@@ -8776,17 +8776,17 @@
         "https://www.youtube.com/shorts/Rl6x48an6sQ",
         "https://mom-mom.net/shop/showcases/69def9a4369b9ea8572e78f5"
       ],
-      "reason": "2026-12-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F61845402347",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F61845402347",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0152",
@@ -8798,17 +8798,17 @@
         "https://naturaorganic.co.kr/product/list.html?cate_no=50",
         "https://naturaorganic.co.kr/"
       ],
-      "reason": "2026-12-01 구매 가능한 개별 판매 페이지와 연령 근거는 확인했으나 판매 페이지에서 동일 제품 KC 번호를 확인하지 못해 보류한다. https://naturaorganic.co.kr/product/list.html?cate_no=50",
+      "reason": "2026-12-04 구매 가능한 개별 판매 페이지와 연령 근거는 확인했으나 판매 페이지에서 동일 제품 KC 번호를 확인하지 못해 보류한다. https://naturaorganic.co.kr/product/list.html?cate_no=50",
       "errors": [
         "kc_number_on_sales_page"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0159",
@@ -8820,17 +8820,17 @@
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F41660358867",
         "https://search.shopping.naver.com/catalog/41660358867"
       ],
-      "reason": "2026-12-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F41660358867",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F41660358867",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0161",
@@ -8844,17 +8844,17 @@
         "https://construction.danawa.com/",
         "https://m.danawa.com/index.html"
       ],
-      "reason": "2026-12-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://m.danawa.com/",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://m.danawa.com/",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0165",
@@ -8865,17 +8865,17 @@
       "directEvidenceUrls": [
         "https://www.kurly.com/goods/1001196694"
       ],
-      "reason": "2026-12-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.kurly.com/goods/1001196694",
+      "reason": "2026-12-04 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.kurly.com/goods/1001196694",
       "errors": [
         "age_basis"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0169",
@@ -8918,10 +8918,10 @@
       "checkedAt": "2026-11-07",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0181",
@@ -8933,17 +8933,17 @@
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F82663328254",
         "https://search.shopping.naver.com/catalog/82663328254"
       ],
-      "reason": "2026-12-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F82663328254",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F82663328254",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0183",
@@ -8959,10 +8959,10 @@
       "checkedAt": "2026-08-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0198",
@@ -8980,17 +8980,17 @@
         "https://m.blog.naver.com/jiyeonee__/224151167982",
         "https://m.blog.naver.com/js2020kim/224151331598"
       ],
-      "reason": "2026-12-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://motherkmall.co.kr/product/%EC%8B%A4%EB%A6%AC%EC%BD%98-%EC%B9%98%EB%B0%9C%EA%B8%B0-%EA%B3%A0%EB%A6%AC%EC%84%B8%ED%8A%B86p/1798/",
+      "reason": "2026-12-04 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://motherkmall.co.kr/product/%EC%8B%A4%EB%A6%AC%EC%BD%98-%EC%B9%98%EB%B0%9C%EA%B8%B0-%EA%B3%A0%EB%A6%AC%EC%84%B8%ED%8A%B86p/1798/",
       "errors": [
         "age_basis"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0199",
@@ -9003,17 +9003,17 @@
         "https://fallcent.com/product/tYant7Eqp8UkVQTx3DZny2cbAl916RGw",
         "https://kr.pinterest.com/pin/679902874981001250/"
       ],
-      "reason": "2026-12-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://fallcent.com/product/tYant7Eqp8UkVQTx3DZny2cbAl916RGw/",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://fallcent.com/product/tYant7Eqp8UkVQTx3DZny2cbAl916RGw/",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0207",
@@ -9027,17 +9027,17 @@
         "https://kr.pinterest.com/pin/2-3--701928291909232630/",
         "https://angemall.com/"
       ],
-      "reason": "2026-12-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.modoo-deal.com/products/409176",
+      "reason": "2026-12-04 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.modoo-deal.com/products/409176",
       "errors": [
         "age_basis"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0209",
@@ -9058,10 +9058,10 @@
       "checkedAt": "2026-11-07",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "MASTER-0210",
@@ -9074,17 +9074,17 @@
         "https://search.shopping.naver.com/catalog/60800342246",
         "https://bestgoodnice.com/%ED%8B%B0%EC%A7%80%EC%97%A0-%EC%9C%A0%EC%95%84%EC%9A%A9-%ED%94%8C%EB%9E%98%ED%8B%B0%EB%84%98-%EC%8B%A4%EB%A6%AC%EC%BD%98-%EA%B8%80%EB%9F%AC%EB%B8%8C%ED%98%95-%ED%86%A0%EB%81%BC-%EC%86%90%EB%AA%A9/"
       ],
-      "reason": "2026-12-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F60800342246",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F60800342246",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "RUN18-016",
@@ -9096,17 +9096,17 @@
         "https://www.pfdbrand.co.kr/shop/shopdetail.html?branduid=11021318",
         "https://fallcent.com/product/p9ax60PoeBmjkru59bhHDz6Q1fp2FsIL/"
       ],
-      "reason": "2026-12-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.pfdbrand.co.kr/shop/shopdetail.html?branduid=11021318",
+      "reason": "2026-12-04 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.pfdbrand.co.kr/shop/shopdetail.html?branduid=11021318",
       "errors": [
         "age_basis"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-038",
@@ -9119,39 +9119,39 @@
         "https://search.shopping.naver.com/catalog/60906015900",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000568300747&siteNo=6001&salestrNo=6005"
       ],
-      "reason": "2026-12-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F60906015900",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F60906015900",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-093",
       "finalDecision": "보류",
       "resolved": false,
-      "checked": true,
-      "changed": true,
+      "checked": false,
+      "changed": false,
       "directEvidenceUrls": [
         "https://www.ssg.com/item/itemView.ssg?itemId=1000629364980",
         "https://www.safetykorea.kr/release/certSearch"
       ],
       "reason": "2026-12-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.ssg.com/item/itemView.ssg?itemId=1000629364980",
       "errors": [
-        "sale_inactive"
+        "all_sales_urls_unreachable"
       ],
       "checkedAt": "2026-12-01",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-103",
@@ -9164,17 +9164,17 @@
         "https://search.shopping.naver.com/catalog/52110614024",
         "https://www.safetykorea.kr/release/certSearch"
       ],
-      "reason": "2026-12-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F52110614024",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F52110614024",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-104",
@@ -9187,17 +9187,17 @@
         "https://search.shopping.naver.com/catalog/52110649977",
         "https://www.safetykorea.kr/release/certSearch"
       ],
-      "reason": "2026-12-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F52110649977",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F52110649977",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-110",
@@ -9210,17 +9210,17 @@
         "https://search.shopping.naver.com/catalog/56542762683",
         "https://www.safetykorea.kr/release/certSearch"
       ],
-      "reason": "2026-12-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F56542762683",
+      "reason": "2026-12-04 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F56542762683",
       "errors": [
         "sale_inactive"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-114",
@@ -9232,39 +9232,39 @@
         "https://www.modoo-deal.com/products/5410424",
         "https://www.safetykorea.kr/release/certSearch"
       ],
-      "reason": "2026-12-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.modoo-deal.com/products/5410424",
+      "reason": "2026-12-04 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.modoo-deal.com/products/5410424",
       "errors": [
         "age_basis"
       ],
-      "checkedAt": "2026-12-01",
+      "checkedAt": "2026-12-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-126",
       "finalDecision": "보류",
       "resolved": false,
-      "checked": true,
-      "changed": true,
+      "checked": false,
+      "changed": false,
       "directEvidenceUrls": [
         "https://www.ssg.com/item/itemView.ssg?itemId=1000554704704",
         "https://www.safetykorea.kr/release/certSearch"
       ],
       "reason": "2026-12-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.ssg.com/item/itemView.ssg?itemId=1000554704704",
       "errors": [
-        "sale_inactive"
+        "all_sales_urls_unreachable"
       ],
       "checkedAt": "2026-12-01",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261201T010117Z.json"
+        "data/revalidation-audits/20261204T071806Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261201T010117Z.json",
-      "lastAuditSha256": "3a1f2b0953c29356a008655976f2934a06a2741db19217b90ebb35f56acf3c66"
+      "lastAuditRef": "data/revalidation-audits/20261204T071806Z.json",
+      "lastAuditSha256": "f44de56c73d4d75cdbc9b740bbf6a13eba0096519cca2378189f453e61928101"
     },
     {
       "id": "TOY-20260729-127",
