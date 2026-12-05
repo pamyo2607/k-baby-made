@@ -1,31 +1,31 @@
 {
   "schemaVersion": 1,
   "campaignId": "20260831-top30-per-category",
-  "lastRun": "2026-12-05T00:19:26+00:00",
-  "waveIndex": 948,
-  "auditRef": "data/new-product-audits/20261205T001926Z-wave-948.json",
-  "auditSha256": "dbfcfb5ff052b541b0fb678277376f13ce13c1df86f0e0b4c9e3618dfebd492d",
+  "lastRun": "2026-12-05T04:22:21+00:00",
+  "waveIndex": 949,
+  "auditRef": "data/new-product-audits/20261205T042221Z-wave-949.json",
+  "auditSha256": "0869ddf79e404d1c9b951265eb5e9af5f56caa9990fee95f9e0adb3553c899ab",
   "selectedCandidateIdsByCategory": {
     "완구": [
-      "DISC-0D652C02C2BE",
-      "DISC-1C371382D808",
-      "DISC-DE3FE9FA1BF7",
-      "DISC-3ECFA92956D4",
-      "DISC-2FD140013A75"
+      "DISC-17AF2CC4E76B",
+      "DISC-429ECB83F618",
+      "DISC-929D6EDC0314",
+      "DISC-652708923712",
+      "DISC-747276D08DD1"
     ],
     "구강·치발기": [
       "DISC-5569855EE205",
-      "DISC-370A0081E260",
-      "DISC-DE4BE23E1844",
-      "DISC-882BEE9E2EEA",
-      "DISC-7AB04F59A55E"
+      "DISC-4321A3B1625D",
+      "DISC-CBE89B1CC686",
+      "DISC-253C2DA9704D",
+      "DISC-66CF4C0DE0E8"
     ],
     "턱받이": [
       "DISC-00F3B0B31AE6",
       "DISC-295018B67406",
-      "DISC-DDFA5D48105B",
-      "DISC-310984A4074A",
-      "DISC-05F7DE4E174E"
+      "DISC-C626D04B1C8A",
+      "DISC-B9C3E219BC06",
+      "DISC-FBB2090854D4"
     ],
     "수유용품": [
       "DISC-7E58AEA631D3",
@@ -37,16 +37,16 @@
     "이유식·식기": [
       "DISC-E65CE5BC0692",
       "DISC-38093C9BAB8E",
-      "DISC-E613D777FA88",
-      "DISC-546D9E7F74B8",
-      "DISC-4B4261BFD7D8"
+      "DISC-94F77C798E72",
+      "DISC-FB6EDF724118",
+      "DISC-3CB5F5C05AB2"
     ],
     "위생·기저귀": [
       "DISC-31ED90B4F001",
       "DISC-0DE982A4ABE5",
+      "DISC-CDA21874E935",
       "DISC-35C01DBC431C",
-      "DISC-4062CE49CD35",
-      "DISC-6CDE0C4EBED9"
+      "DISC-4062CE49CD35"
     ]
   },
   "selectedCount": 30,
@@ -55,9 +55,9 @@
   "attemptsById": {
     "DISC-0008B6574459": 1,
     "DISC-00194BE6874F": 1,
-    "DISC-00F3B0B31AE6": 19,
+    "DISC-00F3B0B31AE6": 20,
     "DISC-023C7FE39335": 52,
-    "DISC-02B5054ADE5E": 45,
+    "DISC-02B5054ADE5E": 46,
     "DISC-02B823B62175": 1,
     "DISC-04044F4FC607": 137,
     "DISC-04826E6558A2": 1,
@@ -80,7 +80,7 @@
     "DISC-0D652C02C2BE": 137,
     "DISC-0D856C9A8548": 1,
     "DISC-0D88C2798F5B": 137,
-    "DISC-0DE982A4ABE5": 8,
+    "DISC-0DE982A4ABE5": 9,
     "DISC-0E6DE0097E42": 1,
     "DISC-0E75D1146EE8": 2,
     "DISC-0F4F63E9179C": 99,
@@ -100,7 +100,7 @@
     "DISC-14FC380C0F27": 1,
     "DISC-166B74C62A72": 1,
     "DISC-17477655AFB7": 1,
-    "DISC-17AF2CC4E76B": 137,
+    "DISC-17AF2CC4E76B": 138,
     "DISC-185EEE7DBE87": 2,
     "DISC-18B6C7871781": 25,
     "DISC-18CE13EA9A80": 86,
@@ -122,7 +122,7 @@
     "DISC-233F1A2F40FE": 2,
     "DISC-23602C5368B3": 2,
     "DISC-2402F5EFA9CD": 138,
-    "DISC-253C2DA9704D": 139,
+    "DISC-253C2DA9704D": 140,
     "DISC-26094954832D": 137,
     "DISC-26278A634B1B": 98,
     "DISC-2672089967EA": 2,
@@ -137,7 +137,7 @@
     "DISC-28D44CDDDDEB": 1,
     "DISC-28D675E79077": 1,
     "DISC-2944E3DD8A30": 1,
-    "DISC-295018B67406": 57,
+    "DISC-295018B67406": 58,
     "DISC-2971333B9B17": 86,
     "DISC-298AB50D5724": 138,
     "DISC-29F5B09705C3": 85,
@@ -159,7 +159,7 @@
     "DISC-30FAFF652D70": 129,
     "DISC-310984A4074A": 86,
     "DISC-3134915D1CCB": 25,
-    "DISC-31ED90B4F001": 8,
+    "DISC-31ED90B4F001": 9,
     "DISC-32075DE21B0B": 1,
     "DISC-32E5BB62159A": 137,
     "DISC-331D46C52B1B": 1,
@@ -169,13 +169,13 @@
     "DISC-3490B6164996": 1,
     "DISC-353828CBF2A2": 1,
     "DISC-358707DDF96F": 1,
-    "DISC-35C01DBC431C": 8,
-    "DISC-360893D8816E": 45,
+    "DISC-35C01DBC431C": 9,
+    "DISC-360893D8816E": 46,
     "DISC-36E9EF85453F": 2,
     "DISC-370A0081E260": 140,
     "DISC-3720383D7EB0": 86,
     "DISC-373DBE006F72": 1,
-    "DISC-38093C9BAB8E": 944,
+    "DISC-38093C9BAB8E": 945,
     "DISC-380EED8B78EE": 1,
     "DISC-385F3DEFAB73": 137,
     "DISC-39AD0FD39567": 138,
@@ -183,7 +183,7 @@
     "DISC-3A4C8273C5C5": 1,
     "DISC-3C25B2A3506D": 1,
     "DISC-3C28D180FB13": 1,
-    "DISC-3CB5F5C05AB2": 128,
+    "DISC-3CB5F5C05AB2": 129,
     "DISC-3CDA1FCEB050": 1,
     "DISC-3DA88049BA91": 1,
     "DISC-3DF03FF91D6D": 139,
@@ -192,16 +192,16 @@
     "DISC-3E73D3CAD00C": 128,
     "DISC-3ECFA92956D4": 137,
     "DISC-40513A179F4B": 12,
-    "DISC-4062CE49CD35": 8,
+    "DISC-4062CE49CD35": 9,
     "DISC-407A160FC4EE": 1,
     "DISC-4093C4A6D3B8": 86,
     "DISC-40C07F7A3515": 1,
     "DISC-415D0689DC32": 26,
     "DISC-41D3147313C4": 73,
-    "DISC-429ECB83F618": 137,
+    "DISC-429ECB83F618": 138,
     "DISC-42C11F685419": 1,
     "DISC-43154670AE14": 98,
-    "DISC-4321A3B1625D": 139,
+    "DISC-4321A3B1625D": 140,
     "DISC-43F499C0757B": 28,
     "DISC-440A46597232": 2,
     "DISC-4465732E5AF6": 1,
@@ -217,13 +217,13 @@
     "DISC-4DCE22F53463": 1,
     "DISC-4DD80F3DB428": 86,
     "DISC-4FD22CB56C56": 98,
-    "DISC-515DA0A2D6FF": 943,
+    "DISC-515DA0A2D6FF": 944,
     "DISC-52279237E55B": 25,
     "DISC-52D5CD27722E": 1,
     "DISC-52D693662B72": 129,
     "DISC-54435E7EE8EE": 1,
     "DISC-546D9E7F74B8": 129,
-    "DISC-5569855EE205": 944,
+    "DISC-5569855EE205": 945,
     "DISC-559232FBF066": 25,
     "DISC-564F444EF38A": 137,
     "DISC-565027D5DB39": 99,
@@ -255,9 +255,9 @@
     "DISC-63851DC4CFD5": 1,
     "DISC-63C4F8BFA558": 1,
     "DISC-644D79A34649": 1,
-    "DISC-652708923712": 137,
+    "DISC-652708923712": 138,
     "DISC-65836C64BABF": 86,
-    "DISC-66CF4C0DE0E8": 139,
+    "DISC-66CF4C0DE0E8": 140,
     "DISC-670F568AA816": 139,
     "DISC-6742F43AB22C": 1,
     "DISC-67CBA6315745": 139,
@@ -280,7 +280,7 @@
     "DISC-7277876153D7": 1,
     "DISC-7456FE9BB314": 137,
     "DISC-746737BC00D6": 1,
-    "DISC-747276D08DD1": 137,
+    "DISC-747276D08DD1": 138,
     "DISC-74A344E4F6AC": 86,
     "DISC-756F151E61EF": 86,
     "DISC-764096ED40A1": 98,
@@ -298,7 +298,7 @@
     "DISC-7CE3202FC332": 1,
     "DISC-7D4647D7325F": 1,
     "DISC-7E4D173BD0F2": 1,
-    "DISC-7E58AEA631D3": 943,
+    "DISC-7E58AEA631D3": 944,
     "DISC-7E6546C39E44": 1,
     "DISC-7F1753FCDF34": 1,
     "DISC-7F6C5E31E181": 129,
@@ -332,13 +332,13 @@
     "DISC-918792A189D9": 1,
     "DISC-91968C028C65": 139,
     "DISC-922559671037": 1,
-    "DISC-929D6EDC0314": 137,
+    "DISC-929D6EDC0314": 138,
     "DISC-92AA0C78EF3B": 86,
     "DISC-9423B48061C1": 129,
     "DISC-946990EB95CB": 138,
-    "DISC-949736FA8DD7": 82,
+    "DISC-949736FA8DD7": 83,
     "DISC-94A8130D3593": 1,
-    "DISC-94F77C798E72": 128,
+    "DISC-94F77C798E72": 129,
     "DISC-95B95E2B588F": 1,
     "DISC-9679F377CFB5": 1,
     "DISC-978644AD6BA9": 1,
@@ -404,7 +404,7 @@
     "DISC-B85B90B87B39": 1,
     "DISC-B8B1FEB80A07": 86,
     "DISC-B8F280836B55": 138,
-    "DISC-B9C3E219BC06": 85,
+    "DISC-B9C3E219BC06": 86,
     "DISC-BA0057540F23": 99,
     "DISC-BA98270F5781": 2,
     "DISC-BAFD1ED7FCC2": 59,
@@ -426,7 +426,7 @@
     "DISC-C3305FBC1AA6": 86,
     "DISC-C3339ABEEC02": 86,
     "DISC-C468437C5565": 86,
-    "DISC-C626D04B1C8A": 85,
+    "DISC-C626D04B1C8A": 86,
     "DISC-C63481CEB6D0": 1,
     "DISC-C6411C9D3B86": 25,
     "DISC-C66510203761": 26,
@@ -435,8 +435,8 @@
     "DISC-C9EEDFE78E85": 99,
     "DISC-CA194F38FEE6": 1,
     "DISC-CBA438B529DA": 1,
-    "DISC-CBE89B1CC686": 139,
-    "DISC-CDA21874E935": 8,
+    "DISC-CBE89B1CC686": 140,
+    "DISC-CDA21874E935": 9,
     "DISC-CDA593A367E7": 1,
     "DISC-D16DA85D0DE3": 2,
     "DISC-D1B8601CE811": 1,
@@ -485,7 +485,7 @@
     "DISC-E51FAA88E501": 86,
     "DISC-E59E6AC16928": 137,
     "DISC-E613D777FA88": 129,
-    "DISC-E65CE5BC0692": 944,
+    "DISC-E65CE5BC0692": 945,
     "DISC-E6C416804471": 1,
     "DISC-E73430371989": 2,
     "DISC-E786DE50A02A": 86,
@@ -523,48 +523,16 @@
     "DISC-FA876D3788D3": 86,
     "DISC-FAADF37372BF": 2,
     "DISC-FAC3904B1B89": 137,
-    "DISC-FB6EDF724118": 128,
+    "DISC-FB6EDF724118": 129,
     "DISC-FBA24B20E463": 137,
-    "DISC-FBB2090854D4": 85,
+    "DISC-FBB2090854D4": 86,
     "DISC-FC2C8A1A0A04": 1,
     "DISC-FD96D5EECEDD": 1,
     "DISC-FDEB6D1F9C05": 86
   },
   "results": [
     {
-      "candidateId": "DISC-0D652C02C2BE",
-      "category": "완구",
-      "decision": "보류",
-      "checked": true,
-      "changed": true,
-      "errors": [
-        "sale_inactive"
-      ],
-      "includedContractErrors": [],
-      "attemptCount": 137,
-      "evidencePagesTried": [
-        "https://conyhub.kr/products/173916/"
-      ],
-      "promotionReadyBeforeDedupe": false
-    },
-    {
-      "candidateId": "DISC-1C371382D808",
-      "category": "완구",
-      "decision": "보류",
-      "checked": true,
-      "changed": true,
-      "errors": [
-        "sale_inactive"
-      ],
-      "includedContractErrors": [],
-      "attemptCount": 137,
-      "evidencePagesTried": [
-        "https://babynimall.co.kr/product/%EC%95%A0%EC%B0%A9-%EB%94%B8%EB%9E%91%EC%9D%B4-%EC%9D%B8%ED%98%95/1426"
-      ],
-      "promotionReadyBeforeDedupe": false
-    },
-    {
-      "candidateId": "DISC-DE3FE9FA1BF7",
+      "candidateId": "DISC-17AF2CC4E76B",
       "category": "완구",
       "decision": "보류",
       "checked": false,
@@ -573,12 +541,12 @@
         "all_sales_urls_unreachable"
       ],
       "includedContractErrors": [],
-      "attemptCount": 137,
+      "attemptCount": 138,
       "evidencePagesTried": [],
       "promotionReadyBeforeDedupe": false
     },
     {
-      "candidateId": "DISC-3ECFA92956D4",
+      "candidateId": "DISC-429ECB83F618",
       "category": "완구",
       "decision": "보류",
       "checked": true,
@@ -587,25 +555,55 @@
         "sale_inactive"
       ],
       "includedContractErrors": [],
-      "attemptCount": 137,
+      "attemptCount": 138,
       "evidencePagesTried": [
-        "https://gift.kakao.com/product/9877213"
+        "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fprod-compare-search-gw.io.naver.com%2Fcatalog%2F84070187493"
       ],
       "promotionReadyBeforeDedupe": false
     },
     {
-      "candidateId": "DISC-2FD140013A75",
+      "candidateId": "DISC-929D6EDC0314",
       "category": "완구",
       "decision": "보류",
       "checked": true,
       "changed": true,
       "errors": [
-        "sale_inactive"
+        "kc_number_on_sales_page"
       ],
       "includedContractErrors": [],
-      "attemptCount": 137,
+      "attemptCount": 138,
       "evidencePagesTried": [
-        "https://moms-nature.com/product/%EB%B1%80%EB%9D%A0%ED%95%B4-%EC%95%84%EA%B8%B0-%EB%94%B8%EB%9E%91%EC%9D%B4-%EB%B0%A4%EB%B6%80-%EC%86%90%EC%88%98%EA%B1%B4-%EC%BA%90%EB%A6%AD%ED%84%B0-%EC%9E%85%EC%B2%B4%EC%96%91%EB%A7%90-3%EC%A2%85/974"
+        "https://whittlezip.com/product/P/51"
+      ],
+      "promotionReadyBeforeDedupe": false
+    },
+    {
+      "candidateId": "DISC-652708923712",
+      "category": "완구",
+      "decision": "보류",
+      "checked": false,
+      "changed": false,
+      "errors": [
+        "all_sales_urls_unreachable"
+      ],
+      "includedContractErrors": [],
+      "attemptCount": 138,
+      "evidencePagesTried": [],
+      "promotionReadyBeforeDedupe": false
+    },
+    {
+      "candidateId": "DISC-747276D08DD1",
+      "category": "완구",
+      "decision": "보류",
+      "checked": true,
+      "changed": true,
+      "errors": [
+        "kc_number_on_sales_page"
+      ],
+      "includedContractErrors": [],
+      "attemptCount": 138,
+      "evidencePagesTried": [
+        "https://www.idus.com/v2/product/0f37ea2b-e5c2-4aa1-80c5-db5790891a96"
       ],
       "promotionReadyBeforeDedupe": false
     },
@@ -614,33 +612,19 @@
       "category": "구강·치발기",
       "decision": "보류",
       "checked": true,
-      "changed": true,
+      "changed": false,
       "errors": [
         "sale_inactive"
       ],
       "includedContractErrors": [],
-      "attemptCount": 944,
+      "attemptCount": 945,
       "evidencePagesTried": [
         "https://store.ohou.se/goods/3159420"
       ],
       "promotionReadyBeforeDedupe": false
     },
     {
-      "candidateId": "DISC-370A0081E260",
-      "category": "구강·치발기",
-      "decision": "보류",
-      "checked": false,
-      "changed": false,
-      "errors": [
-        "all_sales_urls_unreachable"
-      ],
-      "includedContractErrors": [],
-      "attemptCount": 140,
-      "evidencePagesTried": [],
-      "promotionReadyBeforeDedupe": false
-    },
-    {
-      "candidateId": "DISC-DE4BE23E1844",
+      "candidateId": "DISC-4321A3B1625D",
       "category": "구강·치발기",
       "decision": "보류",
       "checked": true,
@@ -651,12 +635,12 @@
       "includedContractErrors": [],
       "attemptCount": 140,
       "evidencePagesTried": [
-        "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F55228453159"
+        "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fprod-compare-search-gw.io.naver.com%2Fcatalog%2F86177772444"
       ],
       "promotionReadyBeforeDedupe": false
     },
     {
-      "candidateId": "DISC-882BEE9E2EEA",
+      "candidateId": "DISC-CBE89B1CC686",
       "category": "구강·치발기",
       "decision": "보류",
       "checked": true,
@@ -667,12 +651,12 @@
       "includedContractErrors": [],
       "attemptCount": 140,
       "evidencePagesTried": [
-        "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F53843674468"
+        "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F89619610582"
       ],
       "promotionReadyBeforeDedupe": false
     },
     {
-      "candidateId": "DISC-7AB04F59A55E",
+      "candidateId": "DISC-253C2DA9704D",
       "category": "구강·치발기",
       "decision": "보류",
       "checked": true,
@@ -683,7 +667,23 @@
       "includedContractErrors": [],
       "attemptCount": 140,
       "evidencePagesTried": [
-        "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F87164348534"
+        "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F83779092781"
+      ],
+      "promotionReadyBeforeDedupe": false
+    },
+    {
+      "candidateId": "DISC-66CF4C0DE0E8",
+      "category": "구강·치발기",
+      "decision": "보류",
+      "checked": true,
+      "changed": true,
+      "errors": [
+        "sale_inactive"
+      ],
+      "includedContractErrors": [],
+      "attemptCount": 140,
+      "evidencePagesTried": [
+        "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fprod-compare-search-gw.io.naver.com%2Fcatalog%2F61140169827"
       ],
       "promotionReadyBeforeDedupe": false
     },
@@ -697,7 +697,7 @@
         "exact_product_page"
       ],
       "includedContractErrors": [],
-      "attemptCount": 19,
+      "attemptCount": 20,
       "evidencePagesTried": [
         "https://image.hnsmall.com/images/goods/143/78374143_r.jpg"
       ],
@@ -713,14 +713,32 @@
         "exact_product_page"
       ],
       "includedContractErrors": [],
-      "attemptCount": 57,
+      "attemptCount": 58,
       "evidencePagesTried": [
         "https://www.bebedeng.co.kr/goods/goods_list.php"
       ],
       "promotionReadyBeforeDedupe": false
     },
     {
-      "candidateId": "DISC-DDFA5D48105B",
+      "candidateId": "DISC-C626D04B1C8A",
+      "category": "턱받이",
+      "decision": "보류",
+      "checked": true,
+      "changed": true,
+      "errors": [
+        "officialAge",
+        "countryOfManufacture",
+        "regulatoryRegime"
+      ],
+      "includedContractErrors": [],
+      "attemptCount": 86,
+      "evidencePagesTried": [
+        "https://moomooz.co.kr/products/129008312"
+      ],
+      "promotionReadyBeforeDedupe": false
+    },
+    {
+      "candidateId": "DISC-B9C3E219BC06",
       "category": "턱받이",
       "decision": "보류",
       "checked": false,
@@ -731,26 +749,12 @@
       "includedContractErrors": [],
       "attemptCount": 86,
       "evidencePagesTried": [
-        "https://cafe24img.poxo.com/soabe212/web/product/tiny/202202/514068907814793a6ceb9e9d8680b066.jpg"
+        "http://eubebe.co.kr/shop/shopdetail.html"
       ],
       "promotionReadyBeforeDedupe": false
     },
     {
-      "candidateId": "DISC-310984A4074A",
-      "category": "턱받이",
-      "decision": "보류",
-      "checked": false,
-      "changed": false,
-      "errors": [
-        "exact_product_page"
-      ],
-      "includedContractErrors": [],
-      "attemptCount": 86,
-      "evidencePagesTried": [],
-      "promotionReadyBeforeDedupe": false
-    },
-    {
-      "candidateId": "DISC-05F7DE4E174E",
+      "candidateId": "DISC-FBB2090854D4",
       "category": "턱받이",
       "decision": "보류",
       "checked": false,
@@ -761,7 +765,7 @@
       "includedContractErrors": [],
       "attemptCount": 86,
       "evidencePagesTried": [
-        "https://cafe24img.poxo.com/konnybaby/web/product/medium/202607/acc96aca4c5e55c407aeb8dff056b6a8.jpg"
+        "https://konny.co.kr/product/list.html"
       ],
       "promotionReadyBeforeDedupe": false
     },
@@ -770,13 +774,13 @@
       "category": "수유용품",
       "decision": "보류",
       "checked": true,
-      "changed": true,
+      "changed": false,
       "errors": [
         "currentSale",
         "regulatoryRegime"
       ],
       "includedContractErrors": [],
-      "attemptCount": 943,
+      "attemptCount": 944,
       "evidencePagesTried": [
         "https://store.ohou.se/goods/1834306"
       ],
@@ -787,7 +791,7 @@
       "category": "수유용품",
       "decision": "보류",
       "checked": true,
-      "changed": true,
+      "changed": false,
       "errors": [
         "currentSale",
         "officialAge",
@@ -795,7 +799,7 @@
         "regulatoryRegime"
       ],
       "includedContractErrors": [],
-      "attemptCount": 943,
+      "attemptCount": 944,
       "evidencePagesTried": [
         "https://store.ohou.se/goods/3559459"
       ],
@@ -811,7 +815,7 @@
         "exact_product_page"
       ],
       "includedContractErrors": [],
-      "attemptCount": 45,
+      "attemptCount": 46,
       "evidencePagesTried": [],
       "promotionReadyBeforeDedupe": false
     },
@@ -825,7 +829,7 @@
         "exact_product_page"
       ],
       "includedContractErrors": [],
-      "attemptCount": 45,
+      "attemptCount": 46,
       "evidencePagesTried": [],
       "promotionReadyBeforeDedupe": false
     },
@@ -839,7 +843,7 @@
         "exact_product_page"
       ],
       "includedContractErrors": [],
-      "attemptCount": 82,
+      "attemptCount": 83,
       "evidencePagesTried": [],
       "promotionReadyBeforeDedupe": false
     },
@@ -848,14 +852,14 @@
       "category": "이유식·식기",
       "decision": "보류",
       "checked": true,
-      "changed": true,
+      "changed": false,
       "errors": [
         "currentSale",
         "officialAge",
         "regulatoryRegime"
       ],
       "includedContractErrors": [],
-      "attemptCount": 944,
+      "attemptCount": 945,
       "evidencePagesTried": [
         "https://store.ohou.se/goods/4066234"
       ],
@@ -866,7 +870,7 @@
       "category": "이유식·식기",
       "decision": "보류",
       "checked": true,
-      "changed": true,
+      "changed": false,
       "errors": [
         "currentSale",
         "officialAge",
@@ -874,54 +878,64 @@
         "regulatoryRegime"
       ],
       "includedContractErrors": [],
-      "attemptCount": 944,
+      "attemptCount": 945,
       "evidencePagesTried": [
         "https://store.ohou.se/goods/3559477"
       ],
       "promotionReadyBeforeDedupe": false
     },
     {
-      "candidateId": "DISC-E613D777FA88",
+      "candidateId": "DISC-94F77C798E72",
       "category": "이유식·식기",
       "decision": "보류",
-      "checked": false,
-      "changed": false,
+      "checked": true,
+      "changed": true,
       "errors": [
-        "exact_product_page"
-      ],
-      "includedContractErrors": [],
-      "attemptCount": 129,
-      "evidencePagesTried": [],
-      "promotionReadyBeforeDedupe": false
-    },
-    {
-      "candidateId": "DISC-546D9E7F74B8",
-      "category": "이유식·식기",
-      "decision": "보류",
-      "checked": false,
-      "changed": false,
-      "errors": [
-        "exact_product_page"
-      ],
-      "includedContractErrors": [],
-      "attemptCount": 129,
-      "evidencePagesTried": [],
-      "promotionReadyBeforeDedupe": false
-    },
-    {
-      "candidateId": "DISC-4B4261BFD7D8",
-      "category": "이유식·식기",
-      "decision": "보류",
-      "checked": false,
-      "changed": false,
-      "errors": [
-        "exact_product_page"
+        "officialAge",
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "sameProductIdentity",
+        "regulatoryRegime"
       ],
       "includedContractErrors": [],
       "attemptCount": 129,
       "evidencePagesTried": [
-        "https://item.elandrs.com/r/image/item/2025-04-02/165ff89b-7b0e-43b3-8fbe-67d7e6b02918.png"
+        "https://www.houseprice.co.kr/goods/baby-weaning-divider-silicone-suction-plate-korea"
       ],
+      "promotionReadyBeforeDedupe": false
+    },
+    {
+      "candidateId": "DISC-FB6EDF724118",
+      "category": "이유식·식기",
+      "decision": "보류",
+      "checked": true,
+      "changed": true,
+      "errors": [
+        "officialAge",
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "sameProductIdentity",
+        "regulatoryRegime"
+      ],
+      "includedContractErrors": [],
+      "attemptCount": 129,
+      "evidencePagesTried": [
+        "https://melipu.kr/product/%ED%9D%A1%EC%B0%A9-%EB%B3%B4%EC%9A%B8-%EC%8B%9D%ED%8C%90/19"
+      ],
+      "promotionReadyBeforeDedupe": false
+    },
+    {
+      "candidateId": "DISC-3CB5F5C05AB2",
+      "category": "이유식·식기",
+      "decision": "보류",
+      "checked": false,
+      "changed": false,
+      "errors": [
+        "exact_product_page"
+      ],
+      "includedContractErrors": [],
+      "attemptCount": 129,
+      "evidencePagesTried": [],
       "promotionReadyBeforeDedupe": false
     },
     {
@@ -929,14 +943,14 @@
       "category": "위생·기저귀",
       "decision": "보류",
       "checked": true,
-      "changed": true,
+      "changed": false,
       "errors": [
         "currentSale",
         "officialAge",
         "sameProductIdentity"
       ],
       "includedContractErrors": [],
-      "attemptCount": 8,
+      "attemptCount": 9,
       "evidencePagesTried": [
         "https://store.ohou.se/goods/208110"
       ],
@@ -947,7 +961,7 @@
       "category": "위생·기저귀",
       "decision": "보류",
       "checked": true,
-      "changed": true,
+      "changed": false,
       "errors": [
         "currentSale",
         "officialAge",
@@ -956,14 +970,14 @@
         "sameProductIdentity"
       ],
       "includedContractErrors": [],
-      "attemptCount": 8,
+      "attemptCount": 9,
       "evidencePagesTried": [
         "https://store.ohou.se/goods/4055202"
       ],
       "promotionReadyBeforeDedupe": false
     },
     {
-      "candidateId": "DISC-35C01DBC431C",
+      "candidateId": "DISC-CDA21874E935",
       "category": "위생·기저귀",
       "decision": "보류",
       "checked": true,
@@ -972,11 +986,30 @@
         "currentSale",
         "officialAge",
         "countryOfManufacture",
+        "regulatoryRegime"
+      ],
+      "includedContractErrors": [],
+      "attemptCount": 9,
+      "evidencePagesTried": [
+        "https://store.ohou.se/goods/1109438"
+      ],
+      "promotionReadyBeforeDedupe": false
+    },
+    {
+      "candidateId": "DISC-35C01DBC431C",
+      "category": "위생·기저귀",
+      "decision": "보류",
+      "checked": true,
+      "changed": false,
+      "errors": [
+        "currentSale",
+        "officialAge",
+        "countryOfManufacture",
         "manufacturerOrImporter",
         "sameProductIdentity"
       ],
       "includedContractErrors": [],
-      "attemptCount": 8,
+      "attemptCount": 9,
       "evidencePagesTried": [
         "https://store.ohou.se/goods/2924645"
       ],
@@ -987,7 +1020,7 @@
       "category": "위생·기저귀",
       "decision": "보류",
       "checked": true,
-      "changed": true,
+      "changed": false,
       "errors": [
         "currentSale",
         "officialAge",
@@ -996,28 +1029,9 @@
         "sameProductIdentity"
       ],
       "includedContractErrors": [],
-      "attemptCount": 8,
-      "evidencePagesTried": [
-        "https://store.ohou.se/goods/1436472"
-      ],
-      "promotionReadyBeforeDedupe": false
-    },
-    {
-      "candidateId": "DISC-6CDE0C4EBED9",
-      "category": "위생·기저귀",
-      "decision": "보류",
-      "checked": true,
-      "changed": true,
-      "errors": [
-        "currentSale",
-        "officialAge",
-        "manufacturerOrImporter",
-        "sameProductIdentity"
-      ],
-      "includedContractErrors": [],
       "attemptCount": 9,
       "evidencePagesTried": [
-        "https://store.ohou.se/goods/927409"
+        "https://store.ohou.se/goods/1436472"
       ],
       "promotionReadyBeforeDedupe": false
     }
@@ -1038,5 +1052,5 @@
     "이유식·식기": 30,
     "위생·기저귀": 30
   },
-  "stagingCount": 1580
+  "stagingCount": 1584
 }
