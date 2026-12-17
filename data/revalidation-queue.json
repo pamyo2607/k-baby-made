@@ -228,24 +228,6 @@
     "priority": 3
   },
   {
-    "id": "MASTER-0007",
-    "category": "위생·기저귀",
-    "brand": "슈퍼대디",
-    "name": "미스터펭 매직슬림 팬티형 키즈형 20매",
-    "checkedAt": "2026-12-17",
-    "missingFields": [
-      "countryOfManufacture",
-      "manufacturerOrImporter",
-      "regulatoryRegime"
-    ],
-    "missingFieldLabels": [
-      "완제품 제조국",
-      "제조사 또는 수입업체",
-      "적용 안전제도"
-    ],
-    "priority": 3
-  },
-  {
     "id": "MASTER-0011",
     "category": "위생·기저귀",
     "brand": "하기스",
@@ -1234,6 +1216,26 @@
       "제조사 또는 수입업체",
       "적용 안전제도",
       "동일 제품 공식 근거 URL"
+    ],
+    "priority": 4
+  },
+  {
+    "id": "MASTER-0007",
+    "category": "위생·기저귀",
+    "brand": "슈퍼대디",
+    "name": "미스터펭 매직슬림 팬티형 키즈형 20매",
+    "checkedAt": "2026-12-17",
+    "missingFields": [
+      "countryOfManufacture",
+      "manufacturerOrImporter",
+      "regulatoryRegime",
+      "officialAge"
+    ],
+    "missingFieldLabels": [
+      "완제품 제조국",
+      "제조사 또는 수입업체",
+      "적용 안전제도",
+      "0~35개월 공식 월령"
     ],
     "priority": 4
   },
@@ -2510,50 +2512,6 @@
     "priority": 5
   },
   {
-    "id": "MASTER-0074",
-    "category": "이유식·식기",
-    "brand": "블루마마",
-    "name": "실리콘 곰돌이 흡착 플레이트",
-    "checkedAt": "2026-12-15",
-    "missingFields": [
-      "officialAge",
-      "countryOfManufacture",
-      "manufacturerOrImporter",
-      "officialEvidence",
-      "currentSale"
-    ],
-    "missingFieldLabels": [
-      "0~35개월 공식 월령",
-      "완제품 제조국",
-      "제조사 또는 수입업체",
-      "동일 제품 공식 근거 URL",
-      "현재 구매 가능한 국내 판매 페이지"
-    ],
-    "priority": 5
-  },
-  {
-    "id": "MASTER-0105",
-    "category": "이유식·식기",
-    "brand": "베베락",
-    "name": "포네르 트라이탄 이유식 보관용기",
-    "checkedAt": "2026-12-15",
-    "missingFields": [
-      "officialAge",
-      "countryOfManufacture",
-      "manufacturerOrImporter",
-      "currentSale",
-      "officialEvidence"
-    ],
-    "missingFieldLabels": [
-      "0~35개월 공식 월령",
-      "완제품 제조국",
-      "제조사 또는 수입업체",
-      "현재 구매 가능한 국내 판매 페이지",
-      "동일 제품 공식 근거 URL"
-    ],
-    "priority": 5
-  },
-  {
     "id": "MASTER-0010",
     "category": "위생·기저귀",
     "brand": "킨도",
@@ -2972,6 +2930,28 @@
     "priority": 5
   },
   {
+    "id": "MASTER-0074",
+    "category": "이유식·식기",
+    "brand": "블루마마",
+    "name": "실리콘 곰돌이 흡착 플레이트",
+    "checkedAt": "2026-12-17",
+    "missingFields": [
+      "officialAge",
+      "countryOfManufacture",
+      "manufacturerOrImporter",
+      "officialEvidence",
+      "currentSale"
+    ],
+    "missingFieldLabels": [
+      "0~35개월 공식 월령",
+      "완제품 제조국",
+      "제조사 또는 수입업체",
+      "동일 제품 공식 근거 URL",
+      "현재 구매 가능한 국내 판매 페이지"
+    ],
+    "priority": 5
+  },
+  {
     "id": "MASTER-0075",
     "category": "이유식·식기",
     "brand": "실유니티",
@@ -3188,6 +3168,28 @@
       "제조사 또는 수입업체",
       "동일 제품 공식 근거 URL",
       "현재 구매 가능한 국내 판매 페이지"
+    ],
+    "priority": 5
+  },
+  {
+    "id": "MASTER-0105",
+    "category": "이유식·식기",
+    "brand": "베베락",
+    "name": "포네르 트라이탄 이유식 보관용기",
+    "checkedAt": "2026-12-17",
+    "missingFields": [
+      "officialAge",
+      "countryOfManufacture",
+      "manufacturerOrImporter",
+      "currentSale",
+      "officialEvidence"
+    ],
+    "missingFieldLabels": [
+      "0~35개월 공식 월령",
+      "완제품 제조국",
+      "제조사 또는 수입업체",
+      "현재 구매 가능한 국내 판매 페이지",
+      "동일 제품 공식 근거 URL"
     ],
     "priority": 5
   },
