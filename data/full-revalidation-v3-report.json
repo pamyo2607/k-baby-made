@@ -1,14 +1,14 @@
 {
   "status": "passed",
   "build": "20260815-dedup449-final1",
-  "generatedAt": "2026-12-17T00:00:00+09:00",
+  "generatedAt": "2026-12-18T00:00:00+09:00",
   "pendingProducts": 374,
   "pendingWithStructuredMissingFields": 374,
   "missingFieldCounts": {
     "countryOfManufacture": 329,
     "officialEvidence": 307,
     "manufacturerOrImporter": 298,
-    "currentSale": 238,
+    "currentSale": 237,
     "safetyKoreaSameModel": 219,
     "officialAge": 207,
     "exactKcNumber": 196,
@@ -169,22 +169,6 @@
       "priority": 2
     },
     {
-      "id": "RUN18-010",
-      "category": "구강·치발기",
-      "brand": "앙쥬",
-      "name": "앙쥬 베스트 치발기 2종 세트",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "exactKcNumber",
-        "safetyKoreaSameModel"
-      ],
-      "missingFieldLabels": [
-        "동일 제품 KC 인증번호",
-        "Safety Korea 동일 모델 연결"
-      ],
-      "priority": 2
-    },
-    {
       "id": "TEETHER-20260801-013",
       "category": "구강·치발기",
       "brand": "베이비앤아이",
@@ -197,6 +181,22 @@
       "missingFieldLabels": [
         "Safety Korea 동일 모델 연결",
         "동일 제품 KC 인증번호"
+      ],
+      "priority": 2
+    },
+    {
+      "id": "RUN18-010",
+      "category": "구강·치발기",
+      "brand": "앙쥬",
+      "name": "앙쥬 베스트 치발기 2종 세트",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "exactKcNumber",
+        "safetyKoreaSameModel"
+      ],
+      "missingFieldLabels": [
+        "동일 제품 KC 인증번호",
+        "Safety Korea 동일 모델 연결"
       ],
       "priority": 2
     },
@@ -777,24 +777,6 @@
       "priority": 3
     },
     {
-      "id": "MASTER-0162",
-      "category": "수유용품",
-      "brand": "순수아",
-      "name": "원터치 빨대컵 빨대형",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "officialAge",
-        "countryOfManufacture",
-        "manufacturerOrImporter"
-      ],
-      "missingFieldLabels": [
-        "0~35개월 공식 월령",
-        "완제품 제조국",
-        "제조사 또는 수입업체"
-      ],
-      "priority": 3
-    },
-    {
       "id": "MASTER-0172",
       "category": "턱받이",
       "brand": "홍스파파",
@@ -863,6 +845,24 @@
         "동일 제품 KC 인증번호",
         "Safety Korea 동일 모델 연결",
         "0~35개월 공식 월령"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "MASTER-0162",
+      "category": "수유용품",
+      "brand": "순수아",
+      "name": "원터치 빨대컵 빨대형",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "officialAge",
+        "countryOfManufacture",
+        "manufacturerOrImporter"
+      ],
+      "missingFieldLabels": [
+        "0~35개월 공식 월령",
+        "완제품 제조국",
+        "제조사 또는 수입업체"
       ],
       "priority": 3
     },
@@ -2087,46 +2087,6 @@
       "priority": 4
     },
     {
-      "id": "MASTER-0166",
-      "category": "턱받이",
-      "brand": "모두아이",
-      "name": "실리콘 턱받이",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "manufacturerOrImporter",
-        "exactKcNumber",
-        "safetyKoreaSameModel",
-        "officialAge"
-      ],
-      "missingFieldLabels": [
-        "제조사 또는 수입업체",
-        "동일 제품 KC 인증번호",
-        "Safety Korea 동일 모델 연결",
-        "0~35개월 공식 월령"
-      ],
-      "priority": 4
-    },
-    {
-      "id": "MASTER-0176",
-      "category": "이유식·식기",
-      "brand": "퍼기",
-      "name": "안심 디바이더 식판 세트",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "regulatoryRegime",
-        "officialAge"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "적용 안전제도",
-        "0~35개월 공식 월령"
-      ],
-      "priority": 4
-    },
-    {
       "id": "MASTER-0178",
       "category": "이유식·식기",
       "brand": "순수아",
@@ -2167,26 +2127,6 @@
       "priority": 4
     },
     {
-      "id": "MASTER-0182",
-      "category": "이유식·식기",
-      "brand": "쁘띠누베",
-      "name": "실리콘 냉동 멀티큐브 20구",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "officialAge",
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "0~35개월 공식 월령",
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 4
-    },
-    {
       "id": "MASTER-0186",
       "category": "수유용품",
       "brand": "그로미미",
@@ -2203,26 +2143,6 @@
         "완제품 제조국",
         "현재 구매 가능한 국내 판매 페이지",
         "동일 제품 공식 근거 URL"
-      ],
-      "priority": 4
-    },
-    {
-      "id": "MASTER-0192",
-      "category": "수유용품",
-      "brand": "하이비",
-      "name": "PPSU 270ml 트윈팩",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "officialEvidence",
-        "regulatoryRegime"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "동일 제품 공식 근거 URL",
-        "적용 안전제도"
       ],
       "priority": 4
     },
@@ -2327,26 +2247,6 @@
       "priority": 4
     },
     {
-      "id": "TEETHER-20260801-027",
-      "category": "구강·치발기",
-      "brand": "앙쥬",
-      "name": "팔찌 치발기",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "currentSale",
-        "manufacturerOrImporter",
-        "safetyKoreaSameModel",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "현재 구매 가능한 국내 판매 페이지",
-        "제조사 또는 수입업체",
-        "Safety Korea 동일 모델 연결",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 4
-    },
-    {
       "id": "TOY-20260729-034",
       "category": "완구",
       "brand": "스윗하트",
@@ -2387,11 +2287,111 @@
       "priority": 4
     },
     {
+      "id": "MASTER-0166",
+      "category": "턱받이",
+      "brand": "모두아이",
+      "name": "실리콘 턱받이",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "manufacturerOrImporter",
+        "exactKcNumber",
+        "safetyKoreaSameModel",
+        "officialAge"
+      ],
+      "missingFieldLabels": [
+        "제조사 또는 수입업체",
+        "동일 제품 KC 인증번호",
+        "Safety Korea 동일 모델 연결",
+        "0~35개월 공식 월령"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "MASTER-0176",
+      "category": "이유식·식기",
+      "brand": "퍼기",
+      "name": "안심 디바이더 식판 세트",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "regulatoryRegime",
+        "officialAge"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "적용 안전제도",
+        "0~35개월 공식 월령"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "MASTER-0182",
+      "category": "이유식·식기",
+      "brand": "쁘띠누베",
+      "name": "실리콘 냉동 멀티큐브 20구",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "officialAge",
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "0~35개월 공식 월령",
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "MASTER-0192",
+      "category": "수유용품",
+      "brand": "하이비",
+      "name": "PPSU 270ml 트윈팩",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "officialEvidence",
+        "regulatoryRegime"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "동일 제품 공식 근거 URL",
+        "적용 안전제도"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "TEETHER-20260801-027",
+      "category": "구강·치발기",
+      "brand": "앙쥬",
+      "name": "팔찌 치발기",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "currentSale",
+        "manufacturerOrImporter",
+        "safetyKoreaSameModel",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "현재 구매 가능한 국내 판매 페이지",
+        "제조사 또는 수입업체",
+        "Safety Korea 동일 모델 연결",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 4
+    },
+    {
       "id": "TOY-20260729-099",
       "category": "완구",
       "brand": "리틀클라우드",
       "name": "스마일 흡착 회전 딸랑이 국민 신생아 목욕 스피너",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "missingFields": [
         "countryOfManufacture",
         "exactKcNumber",
@@ -2403,6 +2403,26 @@
         "동일 제품 KC 인증번호",
         "Safety Korea 동일 모델 연결",
         "0~35개월 공식 월령"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "TOY-20260729-100",
+      "category": "완구",
+      "brand": "플레이맥스",
+      "name": "스핀업 핑꾸핑꾸 흡착 회전 딸랑이 3종세트",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "exactKcNumber",
+        "safetyKoreaSameModel",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "동일 제품 KC 인증번호",
+        "Safety Korea 동일 모델 연결",
+        "동일 제품 공식 근거 URL"
       ],
       "priority": 4
     },
@@ -3573,72 +3593,6 @@
       "priority": 5
     },
     {
-      "id": "MASTER-0154",
-      "category": "위생·기저귀",
-      "brand": "브라운",
-      "name": "네이처 클래식 블루 캡형",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "officialAge",
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "0~35개월 공식 월령",
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "MASTER-0156",
-      "category": "수유용품",
-      "brand": "그로미미",
-      "name": "PPSU 빨대컵",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "officialAge",
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "0~35개월 공식 월령",
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "MASTER-0157",
-      "category": "수유용품",
-      "brand": "락앤락",
-      "name": "피너츠 스누피 리틀럽 PPSU 빨대컵",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "officialAge",
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "0~35개월 공식 월령",
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
       "id": "MASTER-0159",
       "category": "수유용품",
       "brand": "비바",
@@ -3656,50 +3610,6 @@
         "0~35개월 공식 월령",
         "완제품 제조국",
         "제조사 또는 수입업체",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "MASTER-0163",
-      "category": "수유용품",
-      "brand": "순수아",
-      "name": "원터치 스파우트컵",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "officialAge",
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "0~35개월 공식 월령",
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "MASTER-0164",
-      "category": "수유용품",
-      "brand": "그로미미",
-      "name": "유아용 빨대 100p + 홀더 2p",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "officialAge",
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "0~35개월 공식 월령",
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "현재 구매 가능한 국내 판매 페이지",
         "동일 제품 공식 근거 URL"
       ],
       "priority": 5
@@ -3793,50 +3703,6 @@
       "priority": 5
     },
     {
-      "id": "MASTER-0174",
-      "category": "이유식·식기",
-      "brand": "브랜드 미확인",
-      "name": "유아 강력 실리콘 흡착식판 3색상",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "officialAge",
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "0~35개월 공식 월령",
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "MASTER-0175",
-      "category": "이유식·식기",
-      "brand": "탁가온",
-      "name": "123 실리콘 흡착 3구 식판 + 토핑볼 세트",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "officialAge",
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "0~35개월 공식 월령",
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
       "id": "MASTER-0181",
       "category": "이유식·식기",
       "brand": "아가프라",
@@ -3855,94 +3721,6 @@
         "완제품 제조국",
         "제조사 또는 수입업체",
         "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "MASTER-0184",
-      "category": "수유용품",
-      "brand": "모윰",
-      "name": "리얼핏 젖꼭지",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "officialAge",
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "0~35개월 공식 월령",
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "MASTER-0191",
-      "category": "수유용품",
-      "brand": "스펙트라",
-      "name": "PPSU 160ml 4개 구성",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "officialAge",
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "0~35개월 공식 월령",
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "MASTER-0195",
-      "category": "구강·치발기",
-      "brand": "꼬꼬노리",
-      "name": "도토링 고리 치발기 24P + 파우치",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "manufacturerOrImporter",
-        "safetyKoreaSameModel",
-        "officialEvidence",
-        "exactKcNumber",
-        "currentSale"
-      ],
-      "missingFieldLabels": [
-        "제조사 또는 수입업체",
-        "Safety Korea 동일 모델 연결",
-        "동일 제품 공식 근거 URL",
-        "동일 제품 KC 인증번호",
-        "현재 구매 가능한 국내 판매 페이지"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "MASTER-0196",
-      "category": "구강·치발기",
-      "brand": "꼬꼬노리",
-      "name": "도토링 고리 치발기 애드 박스 24개입",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "manufacturerOrImporter",
-        "safetyKoreaSameModel",
-        "officialEvidence",
-        "exactKcNumber",
-        "currentSale"
-      ],
-      "missingFieldLabels": [
-        "제조사 또는 수입업체",
-        "Safety Korea 동일 모델 연결",
-        "동일 제품 공식 근거 URL",
-        "동일 제품 KC 인증번호",
-        "현재 구매 가능한 국내 판매 페이지"
       ],
       "priority": 5
     },
@@ -4013,50 +3791,6 @@
       "priority": 5
     },
     {
-      "id": "MASTER-0213",
-      "category": "이유식·식기",
-      "brand": "글라스락 베이비",
-      "name": "세이프 유리식기 스낵뚜껑 흡착볼",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "officialAge",
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "0~35개월 공식 월령",
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "RUN18-003",
-      "category": "구강·치발기",
-      "brand": "티지엠",
-      "name": "실리콘 과일 치발기 바나나 + 케이스",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "exactKcNumber",
-        "safetyKoreaSameModel",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "동일 제품 KC 인증번호",
-        "Safety Korea 동일 모델 연결",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
       "id": "RUN18-004",
       "category": "구강·치발기",
       "brand": "앙쥬",
@@ -4074,28 +3808,6 @@
         "완제품 제조국",
         "동일 제품 KC 인증번호",
         "Safety Korea 동일 모델 연결",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "RUN18-014",
-      "category": "구강·치발기",
-      "brand": "꼬꼬노리",
-      "name": "도토링 고리 치발기 세트",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "officialAge",
-        "exactKcNumber",
-        "safetyKoreaSameModel",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "0~35개월 공식 월령",
-        "동일 제품 KC 인증번호",
-        "Safety Korea 동일 모델 연결",
-        "현재 구매 가능한 국내 판매 페이지",
         "동일 제품 공식 근거 URL"
       ],
       "priority": 5
@@ -4123,28 +3835,6 @@
       "priority": 5
     },
     {
-      "id": "TEETHER-20260801-004",
-      "category": "구강·치발기",
-      "brand": "메디토이",
-      "name": "젖꼭지 소재 손목치발기 + 케이스",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "manufacturerOrImporter",
-        "exactKcNumber",
-        "safetyKoreaSameModel",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "제조사 또는 수입업체",
-        "동일 제품 KC 인증번호",
-        "Safety Korea 동일 모델 연결",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
       "id": "TEETHER-20260801-006",
       "category": "구강·치발기",
       "brand": "베니앙",
@@ -4163,50 +3853,6 @@
         "동일 제품 공식 근거 URL",
         "0~35개월 공식 월령",
         "현재 구매 가능한 국내 판매 페이지"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "TEETHER-20260801-022",
-      "category": "구강·치발기",
-      "brand": "쁘띠누베",
-      "name": "실리콘 과일 치발기",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "safetyKoreaSameModel",
-        "officialAge",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "Safety Korea 동일 모델 연결",
-        "0~35개월 공식 월령",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "TEETHER-20260801-024",
-      "category": "구강·치발기",
-      "brand": "마마스템",
-      "name": "잼잼몬스터 오리진 손목 치발기",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "exactKcNumber",
-        "safetyKoreaSameModel",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "동일 제품 KC 인증번호",
-        "Safety Korea 동일 모델 연결",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
       ],
       "priority": 5
     },
@@ -4233,120 +3879,10 @@
       "priority": 5
     },
     {
-      "id": "TOY-20260729-001",
-      "category": "완구",
-      "brand": "베이비쥬",
-      "name": "안심 우주선딸랑이",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "exactKcNumber",
-        "safetyKoreaSameModel",
-        "officialEvidence",
-        "currentSale"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "동일 제품 KC 인증번호",
-        "Safety Korea 동일 모델 연결",
-        "동일 제품 공식 근거 URL",
-        "현재 구매 가능한 국내 판매 페이지"
-      ],
-      "priority": 5
-    },
-    {
       "id": "TOY-20260729-003",
       "category": "완구",
       "brand": "므몽",
       "name": "딸랑이 치발기 모음",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "exactKcNumber",
-        "safetyKoreaSameModel",
-        "officialEvidence",
-        "currentSale"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "동일 제품 KC 인증번호",
-        "Safety Korea 동일 모델 연결",
-        "동일 제품 공식 근거 URL",
-        "현재 구매 가능한 국내 판매 페이지"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "TOY-20260729-009",
-      "category": "완구",
-      "brand": "므몽",
-      "name": "애니멀 카볼",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "safetyKoreaSameModel",
-        "officialAge",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "Safety Korea 동일 모델 연결",
-        "0~35개월 공식 월령",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "TOY-20260729-014",
-      "category": "완구",
-      "brand": "하늘썬별",
-      "name": "베이비 감각발달 딸랑이 볼 HUANHE0142",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "exactKcNumber",
-        "safetyKoreaSameModel",
-        "officialEvidence",
-        "currentSale"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "동일 제품 KC 인증번호",
-        "Safety Korea 동일 모델 연결",
-        "동일 제품 공식 근거 URL",
-        "현재 구매 가능한 국내 판매 페이지"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "TOY-20260729-019",
-      "category": "완구",
-      "brand": "하늘썬별",
-      "name": "우주선 흡착 회전 스피너 딸랑이 치발기 3P",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "safetyKoreaSameModel",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "Safety Korea 동일 모델 연결",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "TOY-20260729-023",
-      "category": "완구",
-      "brand": "마야오가닉",
-      "name": "버디래틀",
       "checkedAt": "2026-12-17",
       "missingFields": [
         "countryOfManufacture",
@@ -4387,72 +3923,6 @@
       "priority": 5
     },
     {
-      "id": "TOY-20260729-036",
-      "category": "완구",
-      "brand": "스윗하트",
-      "name": "오가닉 꼬마신사 딸랑이인형",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "exactKcNumber",
-        "safetyKoreaSameModel",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "동일 제품 KC 인증번호",
-        "Safety Korea 동일 모델 연결",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "TOY-20260729-059",
-      "category": "완구",
-      "brand": "해피플레이",
-      "name": "헤엄치는 파닥파닥 오리 레드",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "safetyKoreaSameModel",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "Safety Korea 동일 모델 연결",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "TOY-20260729-070",
-      "category": "완구",
-      "brand": "해피플레이",
-      "name": "헤엄치는 파닥파닥 개구리 레드",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "safetyKoreaSameModel",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "Safety Korea 동일 모델 연결",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
       "id": "TOY-20260729-081",
       "category": "완구",
       "brand": "투키토이",
@@ -4475,94 +3945,6 @@
       "priority": 5
     },
     {
-      "id": "TOY-20260729-085",
-      "category": "완구",
-      "brand": "캐스비",
-      "name": "말랑팡팡 쌓기블록 9종 2719",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "safetyKoreaSameModel",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "Safety Korea 동일 모델 연결",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "TOY-20260729-088",
-      "category": "완구",
-      "brand": "캐스비",
-      "name": "레인보우 스카프놀이 10종",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "safetyKoreaSameModel",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "Safety Korea 동일 모델 연결",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "TOY-20260729-096",
-      "category": "완구",
-      "brand": "피에스타",
-      "name": "영유아 삑삑이 딸랑이 곰",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "exactKcNumber",
-        "safetyKoreaSameModel",
-        "officialEvidence",
-        "currentSale"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "동일 제품 KC 인증번호",
-        "Safety Korea 동일 모델 연결",
-        "동일 제품 공식 근거 URL",
-        "현재 구매 가능한 국내 판매 페이지"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "TOY-20260729-100",
-      "category": "완구",
-      "brand": "플레이맥스",
-      "name": "스핀업 핑꾸핑꾸 흡착 회전 딸랑이 3종세트",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "exactKcNumber",
-        "safetyKoreaSameModel",
-        "officialEvidence",
-        "currentSale"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "동일 제품 KC 인증번호",
-        "Safety Korea 동일 모델 연결",
-        "동일 제품 공식 근거 URL",
-        "현재 구매 가능한 국내 판매 페이지"
-      ],
-      "priority": 5
-    },
-    {
       "id": "TOY-20260729-106",
       "category": "완구",
       "brand": "리틀클라우드",
@@ -4581,28 +3963,6 @@
         "동일 제품 KC 인증번호",
         "Safety Korea 동일 모델 연결",
         "0~35개월 공식 월령"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "TOY-20260729-108",
-      "category": "완구",
-      "brand": "오너클랜",
-      "name": "출산용품 아기 장난감 국민 딸랑이 신생아 완구",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "safetyKoreaSameModel",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "Safety Korea 동일 모델 연결",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
       ],
       "priority": 5
     },
@@ -5135,6 +4495,644 @@
       "priority": 5
     },
     {
+      "id": "MASTER-0154",
+      "category": "위생·기저귀",
+      "brand": "브라운",
+      "name": "네이처 클래식 블루 캡형",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "officialAge",
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "0~35개월 공식 월령",
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "MASTER-0156",
+      "category": "수유용품",
+      "brand": "그로미미",
+      "name": "PPSU 빨대컵",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "officialAge",
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "0~35개월 공식 월령",
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "MASTER-0157",
+      "category": "수유용품",
+      "brand": "락앤락",
+      "name": "피너츠 스누피 리틀럽 PPSU 빨대컵",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "officialAge",
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "0~35개월 공식 월령",
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "MASTER-0163",
+      "category": "수유용품",
+      "brand": "순수아",
+      "name": "원터치 스파우트컵",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "officialAge",
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "0~35개월 공식 월령",
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "MASTER-0164",
+      "category": "수유용품",
+      "brand": "그로미미",
+      "name": "유아용 빨대 100p + 홀더 2p",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "officialAge",
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "0~35개월 공식 월령",
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "MASTER-0174",
+      "category": "이유식·식기",
+      "brand": "브랜드 미확인",
+      "name": "유아 강력 실리콘 흡착식판 3색상",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "officialAge",
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "0~35개월 공식 월령",
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "MASTER-0175",
+      "category": "이유식·식기",
+      "brand": "탁가온",
+      "name": "123 실리콘 흡착 3구 식판 + 토핑볼 세트",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "officialAge",
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "0~35개월 공식 월령",
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "MASTER-0184",
+      "category": "수유용품",
+      "brand": "모윰",
+      "name": "리얼핏 젖꼭지",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "officialAge",
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "0~35개월 공식 월령",
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "MASTER-0191",
+      "category": "수유용품",
+      "brand": "스펙트라",
+      "name": "PPSU 160ml 4개 구성",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "officialAge",
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "0~35개월 공식 월령",
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "MASTER-0195",
+      "category": "구강·치발기",
+      "brand": "꼬꼬노리",
+      "name": "도토링 고리 치발기 24P + 파우치",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "manufacturerOrImporter",
+        "safetyKoreaSameModel",
+        "officialEvidence",
+        "exactKcNumber",
+        "currentSale"
+      ],
+      "missingFieldLabels": [
+        "제조사 또는 수입업체",
+        "Safety Korea 동일 모델 연결",
+        "동일 제품 공식 근거 URL",
+        "동일 제품 KC 인증번호",
+        "현재 구매 가능한 국내 판매 페이지"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "MASTER-0196",
+      "category": "구강·치발기",
+      "brand": "꼬꼬노리",
+      "name": "도토링 고리 치발기 애드 박스 24개입",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "manufacturerOrImporter",
+        "safetyKoreaSameModel",
+        "officialEvidence",
+        "exactKcNumber",
+        "currentSale"
+      ],
+      "missingFieldLabels": [
+        "제조사 또는 수입업체",
+        "Safety Korea 동일 모델 연결",
+        "동일 제품 공식 근거 URL",
+        "동일 제품 KC 인증번호",
+        "현재 구매 가능한 국내 판매 페이지"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "MASTER-0213",
+      "category": "이유식·식기",
+      "brand": "글라스락 베이비",
+      "name": "세이프 유리식기 스낵뚜껑 흡착볼",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "officialAge",
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "0~35개월 공식 월령",
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "RUN18-003",
+      "category": "구강·치발기",
+      "brand": "티지엠",
+      "name": "실리콘 과일 치발기 바나나 + 케이스",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "exactKcNumber",
+        "safetyKoreaSameModel",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "동일 제품 KC 인증번호",
+        "Safety Korea 동일 모델 연결",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "RUN18-014",
+      "category": "구강·치발기",
+      "brand": "꼬꼬노리",
+      "name": "도토링 고리 치발기 세트",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "officialAge",
+        "exactKcNumber",
+        "safetyKoreaSameModel",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "0~35개월 공식 월령",
+        "동일 제품 KC 인증번호",
+        "Safety Korea 동일 모델 연결",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "TEETHER-20260801-004",
+      "category": "구강·치발기",
+      "brand": "메디토이",
+      "name": "젖꼭지 소재 손목치발기 + 케이스",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "manufacturerOrImporter",
+        "exactKcNumber",
+        "safetyKoreaSameModel",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "제조사 또는 수입업체",
+        "동일 제품 KC 인증번호",
+        "Safety Korea 동일 모델 연결",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "TEETHER-20260801-022",
+      "category": "구강·치발기",
+      "brand": "쁘띠누베",
+      "name": "실리콘 과일 치발기",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "safetyKoreaSameModel",
+        "officialAge",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "Safety Korea 동일 모델 연결",
+        "0~35개월 공식 월령",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "TEETHER-20260801-024",
+      "category": "구강·치발기",
+      "brand": "마마스템",
+      "name": "잼잼몬스터 오리진 손목 치발기",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "exactKcNumber",
+        "safetyKoreaSameModel",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "동일 제품 KC 인증번호",
+        "Safety Korea 동일 모델 연결",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "TOY-20260729-001",
+      "category": "완구",
+      "brand": "베이비쥬",
+      "name": "안심 우주선딸랑이",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "exactKcNumber",
+        "safetyKoreaSameModel",
+        "officialEvidence",
+        "currentSale"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "동일 제품 KC 인증번호",
+        "Safety Korea 동일 모델 연결",
+        "동일 제품 공식 근거 URL",
+        "현재 구매 가능한 국내 판매 페이지"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "TOY-20260729-009",
+      "category": "완구",
+      "brand": "므몽",
+      "name": "애니멀 카볼",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "safetyKoreaSameModel",
+        "officialAge",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "Safety Korea 동일 모델 연결",
+        "0~35개월 공식 월령",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "TOY-20260729-014",
+      "category": "완구",
+      "brand": "하늘썬별",
+      "name": "베이비 감각발달 딸랑이 볼 HUANHE0142",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "exactKcNumber",
+        "safetyKoreaSameModel",
+        "officialEvidence",
+        "currentSale"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "동일 제품 KC 인증번호",
+        "Safety Korea 동일 모델 연결",
+        "동일 제품 공식 근거 URL",
+        "현재 구매 가능한 국내 판매 페이지"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "TOY-20260729-019",
+      "category": "완구",
+      "brand": "하늘썬별",
+      "name": "우주선 흡착 회전 스피너 딸랑이 치발기 3P",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "safetyKoreaSameModel",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "Safety Korea 동일 모델 연결",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "TOY-20260729-023",
+      "category": "완구",
+      "brand": "마야오가닉",
+      "name": "버디래틀",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "exactKcNumber",
+        "safetyKoreaSameModel",
+        "officialEvidence",
+        "currentSale"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "동일 제품 KC 인증번호",
+        "Safety Korea 동일 모델 연결",
+        "동일 제품 공식 근거 URL",
+        "현재 구매 가능한 국내 판매 페이지"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "TOY-20260729-036",
+      "category": "완구",
+      "brand": "스윗하트",
+      "name": "오가닉 꼬마신사 딸랑이인형",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "exactKcNumber",
+        "safetyKoreaSameModel",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "동일 제품 KC 인증번호",
+        "Safety Korea 동일 모델 연결",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "TOY-20260729-059",
+      "category": "완구",
+      "brand": "해피플레이",
+      "name": "헤엄치는 파닥파닥 오리 레드",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "safetyKoreaSameModel",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "Safety Korea 동일 모델 연결",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "TOY-20260729-070",
+      "category": "완구",
+      "brand": "해피플레이",
+      "name": "헤엄치는 파닥파닥 개구리 레드",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "safetyKoreaSameModel",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "Safety Korea 동일 모델 연결",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "TOY-20260729-085",
+      "category": "완구",
+      "brand": "캐스비",
+      "name": "말랑팡팡 쌓기블록 9종 2719",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "safetyKoreaSameModel",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "Safety Korea 동일 모델 연결",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "TOY-20260729-088",
+      "category": "완구",
+      "brand": "캐스비",
+      "name": "레인보우 스카프놀이 10종",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "safetyKoreaSameModel",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "Safety Korea 동일 모델 연결",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "TOY-20260729-096",
+      "category": "완구",
+      "brand": "피에스타",
+      "name": "영유아 삑삑이 딸랑이 곰",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "exactKcNumber",
+        "safetyKoreaSameModel",
+        "officialEvidence",
+        "currentSale"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "동일 제품 KC 인증번호",
+        "Safety Korea 동일 모델 연결",
+        "동일 제품 공식 근거 URL",
+        "현재 구매 가능한 국내 판매 페이지"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "TOY-20260729-108",
+      "category": "완구",
+      "brand": "오너클랜",
+      "name": "출산용품 아기 장난감 국민 딸랑이 신생아 완구",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "safetyKoreaSameModel",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "Safety Korea 동일 모델 연결",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
       "id": "TOY-20260729-127",
       "category": "완구",
       "brand": "해피플레이",
@@ -5495,30 +5493,6 @@
       "priority": 6
     },
     {
-      "id": "MASTER-0155",
-      "category": "위생·기저귀",
-      "brand": "페넬로페",
-      "name": "볼리드 네이비 캡형",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "officialEvidence",
-        "regulatoryRegime",
-        "officialAge",
-        "currentSale"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "동일 제품 공식 근거 URL",
-        "적용 안전제도",
-        "0~35개월 공식 월령",
-        "현재 구매 가능한 국내 판매 페이지"
-      ],
-      "priority": 6
-    },
-    {
       "id": "MASTER-0202",
       "category": "구강·치발기",
       "brand": "심통",
@@ -5711,30 +5685,6 @@
       "priority": 6
     },
     {
-      "id": "TEETHER-20260801-020",
-      "category": "구강·치발기",
-      "brand": "베이비바나나",
-      "name": "실리콘 바나나 치발기",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "exactKcNumber",
-        "safetyKoreaSameModel",
-        "officialEvidence",
-        "officialAge",
-        "currentSale"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "동일 제품 KC 인증번호",
-        "Safety Korea 동일 모델 연결",
-        "동일 제품 공식 근거 URL",
-        "0~35개월 공식 월령",
-        "현재 구매 가능한 국내 판매 페이지"
-      ],
-      "priority": 6
-    },
-    {
       "id": "TEETHER-20260801-023",
       "category": "구강·치발기",
       "brand": "마마루",
@@ -5851,30 +5801,6 @@
         "Safety Korea 동일 모델 연결",
         "동일 제품 공식 근거 URL",
         "0~35개월 공식 월령"
-      ],
-      "priority": 6
-    },
-    {
-      "id": "TOY-20260729-015",
-      "category": "완구",
-      "brand": "치코",
-      "name": "코끼리 치발 딸랑이",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "exactKcNumber",
-        "safetyKoreaSameModel",
-        "officialEvidence",
-        "officialAge",
-        "currentSale"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "동일 제품 KC 인증번호",
-        "Safety Korea 동일 모델 연결",
-        "동일 제품 공식 근거 URL",
-        "0~35개월 공식 월령",
-        "현재 구매 가능한 국내 판매 페이지"
       ],
       "priority": 6
     },
@@ -6287,30 +6213,6 @@
       "priority": 6
     },
     {
-      "id": "TOY-20260729-058",
-      "category": "완구",
-      "brand": "해피플레이",
-      "name": "헤엄치는 파닥파닥 거북이 그린",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "safetyKoreaSameModel",
-        "officialEvidence",
-        "exactKcNumber",
-        "currentSale"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "Safety Korea 동일 모델 연결",
-        "동일 제품 공식 근거 URL",
-        "동일 제품 KC 인증번호",
-        "현재 구매 가능한 국내 판매 페이지"
-      ],
-      "priority": 6
-    },
-    {
       "id": "TOY-20260729-060",
       "category": "완구",
       "brand": "오즈토이",
@@ -6383,30 +6285,6 @@
       "priority": 6
     },
     {
-      "id": "TOY-20260729-068",
-      "category": "완구",
-      "brand": "플레이맥스",
-      "name": "오리 뜰채",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "exactKcNumber",
-        "safetyKoreaSameModel",
-        "officialAge",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "동일 제품 KC 인증번호",
-        "Safety Korea 동일 모델 연결",
-        "0~35개월 공식 월령",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 6
-    },
-    {
       "id": "TOY-20260729-074",
       "category": "완구",
       "brand": "캐스비",
@@ -6427,30 +6305,6 @@
         "Safety Korea 동일 모델 연결",
         "현재 구매 가능한 국내 판매 페이지",
         "동일 제품 공식 근거 URL"
-      ],
-      "priority": 6
-    },
-    {
-      "id": "TOY-20260729-078",
-      "category": "완구",
-      "brand": "미확인",
-      "name": "헤엄치는 동물 목욕놀이",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "exactKcNumber",
-        "safetyKoreaSameModel",
-        "officialEvidence",
-        "officialAge",
-        "currentSale"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "동일 제품 KC 인증번호",
-        "Safety Korea 동일 모델 연결",
-        "동일 제품 공식 근거 URL",
-        "0~35개월 공식 월령",
-        "현재 구매 가능한 국내 판매 페이지"
       ],
       "priority": 6
     },
@@ -6593,54 +6447,6 @@
         "제조사 또는 수입업체",
         "동일 제품 KC 인증번호",
         "Safety Korea 동일 모델 연결",
-        "동일 제품 공식 근거 URL",
-        "현재 구매 가능한 국내 판매 페이지"
-      ],
-      "priority": 6
-    },
-    {
-      "id": "TOY-20260729-098",
-      "category": "완구",
-      "brand": "오너클랜",
-      "name": "예쁜 신생아 아기 딸랑이 영아완구 장난감",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "safetyKoreaSameModel",
-        "officialEvidence",
-        "exactKcNumber",
-        "currentSale"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "Safety Korea 동일 모델 연결",
-        "동일 제품 공식 근거 URL",
-        "동일 제품 KC 인증번호",
-        "현재 구매 가능한 국내 판매 페이지"
-      ],
-      "priority": 6
-    },
-    {
-      "id": "TOY-20260729-102",
-      "category": "완구",
-      "brand": "미확인",
-      "name": "소리나는 신생아 딸랑이 장난감 출산 선물 완구",
-      "checkedAt": "2026-12-17",
-      "missingFields": [
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "safetyKoreaSameModel",
-        "exactKcNumber",
-        "officialEvidence",
-        "currentSale"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "Safety Korea 동일 모델 연결",
-        "동일 제품 KC 인증번호",
         "동일 제품 공식 근거 URL",
         "현재 구매 가능한 국내 판매 페이지"
       ],
@@ -7651,6 +7457,198 @@
         "Safety Korea 동일 모델 연결",
         "현재 구매 가능한 국내 판매 페이지",
         "동일 제품 공식 근거 URL"
+      ],
+      "priority": 6
+    },
+    {
+      "id": "MASTER-0155",
+      "category": "위생·기저귀",
+      "brand": "페넬로페",
+      "name": "볼리드 네이비 캡형",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "officialEvidence",
+        "regulatoryRegime",
+        "officialAge",
+        "currentSale"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "동일 제품 공식 근거 URL",
+        "적용 안전제도",
+        "0~35개월 공식 월령",
+        "현재 구매 가능한 국내 판매 페이지"
+      ],
+      "priority": 6
+    },
+    {
+      "id": "TEETHER-20260801-020",
+      "category": "구강·치발기",
+      "brand": "베이비바나나",
+      "name": "실리콘 바나나 치발기",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "exactKcNumber",
+        "safetyKoreaSameModel",
+        "officialEvidence",
+        "officialAge",
+        "currentSale"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "동일 제품 KC 인증번호",
+        "Safety Korea 동일 모델 연결",
+        "동일 제품 공식 근거 URL",
+        "0~35개월 공식 월령",
+        "현재 구매 가능한 국내 판매 페이지"
+      ],
+      "priority": 6
+    },
+    {
+      "id": "TOY-20260729-015",
+      "category": "완구",
+      "brand": "치코",
+      "name": "코끼리 치발 딸랑이",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "exactKcNumber",
+        "safetyKoreaSameModel",
+        "officialEvidence",
+        "officialAge",
+        "currentSale"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "동일 제품 KC 인증번호",
+        "Safety Korea 동일 모델 연결",
+        "동일 제품 공식 근거 URL",
+        "0~35개월 공식 월령",
+        "현재 구매 가능한 국내 판매 페이지"
+      ],
+      "priority": 6
+    },
+    {
+      "id": "TOY-20260729-058",
+      "category": "완구",
+      "brand": "해피플레이",
+      "name": "헤엄치는 파닥파닥 거북이 그린",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "safetyKoreaSameModel",
+        "officialEvidence",
+        "exactKcNumber",
+        "currentSale"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "Safety Korea 동일 모델 연결",
+        "동일 제품 공식 근거 URL",
+        "동일 제품 KC 인증번호",
+        "현재 구매 가능한 국내 판매 페이지"
+      ],
+      "priority": 6
+    },
+    {
+      "id": "TOY-20260729-068",
+      "category": "완구",
+      "brand": "플레이맥스",
+      "name": "오리 뜰채",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "exactKcNumber",
+        "safetyKoreaSameModel",
+        "officialAge",
+        "currentSale",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "동일 제품 KC 인증번호",
+        "Safety Korea 동일 모델 연결",
+        "0~35개월 공식 월령",
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 6
+    },
+    {
+      "id": "TOY-20260729-078",
+      "category": "완구",
+      "brand": "미확인",
+      "name": "헤엄치는 동물 목욕놀이",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "exactKcNumber",
+        "safetyKoreaSameModel",
+        "officialEvidence",
+        "officialAge",
+        "currentSale"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "동일 제품 KC 인증번호",
+        "Safety Korea 동일 모델 연결",
+        "동일 제품 공식 근거 URL",
+        "0~35개월 공식 월령",
+        "현재 구매 가능한 국내 판매 페이지"
+      ],
+      "priority": 6
+    },
+    {
+      "id": "TOY-20260729-098",
+      "category": "완구",
+      "brand": "오너클랜",
+      "name": "예쁜 신생아 아기 딸랑이 영아완구 장난감",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "safetyKoreaSameModel",
+        "officialEvidence",
+        "exactKcNumber",
+        "currentSale"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "Safety Korea 동일 모델 연결",
+        "동일 제품 공식 근거 URL",
+        "동일 제품 KC 인증번호",
+        "현재 구매 가능한 국내 판매 페이지"
+      ],
+      "priority": 6
+    },
+    {
+      "id": "TOY-20260729-102",
+      "category": "완구",
+      "brand": "미확인",
+      "name": "소리나는 신생아 딸랑이 장난감 출산 선물 완구",
+      "checkedAt": "2026-12-18",
+      "missingFields": [
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "safetyKoreaSameModel",
+        "exactKcNumber",
+        "officialEvidence",
+        "currentSale"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "Safety Korea 동일 모델 연결",
+        "동일 제품 KC 인증번호",
+        "동일 제품 공식 근거 URL",
+        "현재 구매 가능한 국내 판매 페이지"
       ],
       "priority": 6
     },
