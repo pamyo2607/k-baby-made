@@ -5,14 +5,14 @@
   "pendingProducts": 374,
   "pendingWithStructuredMissingFields": 374,
   "missingFieldCounts": {
-    "countryOfManufacture": 329,
+    "countryOfManufacture": 330,
     "officialEvidence": 307,
     "manufacturerOrImporter": 298,
     "currentSale": 244,
     "safetyKoreaSameModel": 219,
-    "officialAge": 207,
+    "officialAge": 204,
     "exactKcNumber": 196,
-    "regulatoryRegime": 36
+    "regulatoryRegime": 37
   },
   "labels": {
     "currentSale": "현재 구매 가능한 국내 판매 페이지",
@@ -259,24 +259,6 @@
       "category": "위생·기저귀",
       "brand": "하기스",
       "name": "2025 네이처메이드",
-      "checkedAt": "2026-12-19",
-      "missingFields": [
-        "officialAge",
-        "manufacturerOrImporter",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "0~35개월 공식 월령",
-        "제조사 또는 수입업체",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 3
-    },
-    {
-      "id": "MASTER-0014",
-      "category": "위생·기저귀",
-      "brand": "하기스",
-      "name": "네이처메이드 썸머",
       "checkedAt": "2026-12-19",
       "missingFields": [
         "officialAge",
@@ -683,6 +665,24 @@
         "0~35개월 공식 월령",
         "제조사 또는 수입업체",
         "동일 제품 공식 근거 URL"
+      ],
+      "priority": 3
+    },
+    {
+      "id": "MASTER-0119",
+      "category": "이유식·식기",
+      "brand": "인콕",
+      "name": "이중밀폐 이유식큐브 6구",
+      "checkedAt": "2026-12-19",
+      "missingFields": [
+        "manufacturerOrImporter",
+        "countryOfManufacture",
+        "regulatoryRegime"
+      ],
+      "missingFieldLabels": [
+        "제조사 또는 수입업체",
+        "완제품 제조국",
+        "적용 안전제도"
       ],
       "priority": 3
     },
@@ -1185,26 +1185,6 @@
       "priority": 4
     },
     {
-      "id": "MASTER-0099",
-      "category": "이유식·식기",
-      "brand": "판테온",
-      "name": "실리콘 초기·중기 이유식 스푼 대 + 케이스",
-      "checkedAt": "2026-12-18",
-      "missingFields": [
-        "officialAge",
-        "manufacturerOrImporter",
-        "currentSale",
-        "officialEvidence"
-      ],
-      "missingFieldLabels": [
-        "0~35개월 공식 월령",
-        "제조사 또는 수입업체",
-        "현재 구매 가능한 국내 판매 페이지",
-        "동일 제품 공식 근거 URL"
-      ],
-      "priority": 4
-    },
-    {
       "id": "MASTER-0002",
       "category": "위생·기저귀",
       "brand": "마미포코",
@@ -1301,6 +1281,26 @@
         "제조사 또는 수입업체",
         "적용 안전제도",
         "0~35개월 공식 월령"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "MASTER-0014",
+      "category": "위생·기저귀",
+      "brand": "하기스",
+      "name": "네이처메이드 썸머",
+      "checkedAt": "2026-12-19",
+      "missingFields": [
+        "manufacturerOrImporter",
+        "officialEvidence",
+        "countryOfManufacture",
+        "regulatoryRegime"
+      ],
+      "missingFieldLabels": [
+        "제조사 또는 수입업체",
+        "동일 제품 공식 근거 URL",
+        "완제품 제조국",
+        "적용 안전제도"
       ],
       "priority": 4
     },
@@ -1625,6 +1625,26 @@
       "priority": 4
     },
     {
+      "id": "MASTER-0064",
+      "category": "수유용품",
+      "brand": "유비맘",
+      "name": "빨대컵 꼭지 리필 2개",
+      "checkedAt": "2026-12-19",
+      "missingFields": [
+        "countryOfManufacture",
+        "officialEvidence",
+        "manufacturerOrImporter",
+        "regulatoryRegime"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "동일 제품 공식 근거 URL",
+        "제조사 또는 수입업체",
+        "적용 안전제도"
+      ],
+      "priority": 4
+    },
+    {
       "id": "MASTER-0065",
       "category": "수유용품",
       "brand": "유비맘",
@@ -1865,22 +1885,22 @@
       "priority": 4
     },
     {
-      "id": "MASTER-0119",
+      "id": "MASTER-0099",
       "category": "이유식·식기",
-      "brand": "인콕",
-      "name": "이중밀폐 이유식큐브 6구",
+      "brand": "판테온",
+      "name": "실리콘 초기·중기 이유식 스푼 대 + 케이스",
       "checkedAt": "2026-12-19",
       "missingFields": [
+        "officialAge",
         "manufacturerOrImporter",
-        "countryOfManufacture",
-        "regulatoryRegime",
-        "officialAge"
+        "currentSale",
+        "officialEvidence"
       ],
       "missingFieldLabels": [
+        "0~35개월 공식 월령",
         "제조사 또는 수입업체",
-        "완제품 제조국",
-        "적용 안전제도",
-        "0~35개월 공식 월령"
+        "현재 구매 가능한 국내 판매 페이지",
+        "동일 제품 공식 근거 URL"
       ],
       "priority": 4
     },
@@ -2905,28 +2925,6 @@
         "제조사 또는 수입업체",
         "현재 구매 가능한 국내 판매 페이지",
         "동일 제품 공식 근거 URL"
-      ],
-      "priority": 5
-    },
-    {
-      "id": "MASTER-0063",
-      "category": "수유용품",
-      "brand": "하이비",
-      "name": "PPSU 이지유 간편 빨대컵 2단계",
-      "checkedAt": "2026-12-19",
-      "missingFields": [
-        "countryOfManufacture",
-        "officialEvidence",
-        "manufacturerOrImporter",
-        "regulatoryRegime",
-        "officialAge"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "동일 제품 공식 근거 URL",
-        "제조사 또는 수입업체",
-        "적용 안전제도",
-        "0~35개월 공식 월령"
       ],
       "priority": 5
     },
@@ -5363,10 +5361,10 @@
       "priority": 6
     },
     {
-      "id": "MASTER-0064",
+      "id": "MASTER-0063",
       "category": "수유용품",
-      "brand": "유비맘",
-      "name": "빨대컵 꼭지 리필 2개",
+      "brand": "하이비",
+      "name": "PPSU 이지유 간편 빨대컵 2단계",
       "checkedAt": "2026-12-19",
       "missingFields": [
         "countryOfManufacture",
