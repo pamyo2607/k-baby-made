@@ -8,7 +8,7 @@
     "countryOfManufacture": 330,
     "officialEvidence": 307,
     "manufacturerOrImporter": 298,
-    "currentSale": 244,
+    "currentSale": 246,
     "safetyKoreaSameModel": 219,
     "officialAge": 204,
     "exactKcNumber": 196,
@@ -2305,26 +2305,6 @@
       "priority": 4
     },
     {
-      "id": "TEETHER-20260801-007",
-      "category": "구강·치발기",
-      "brand": "아띠래빗",
-      "name": "토끼 치발기 글러브형 + 케이스",
-      "checkedAt": "2026-12-19",
-      "missingFields": [
-        "exactKcNumber",
-        "safetyKoreaSameModel",
-        "officialEvidence",
-        "officialAge"
-      ],
-      "missingFieldLabels": [
-        "동일 제품 KC 인증번호",
-        "Safety Korea 동일 모델 연결",
-        "동일 제품 공식 근거 URL",
-        "0~35개월 공식 월령"
-      ],
-      "priority": 4
-    },
-    {
       "id": "TEETHER-20260801-017",
       "category": "구강·치발기",
       "brand": "앙쥬",
@@ -3457,28 +3437,6 @@
       "priority": 5
     },
     {
-      "id": "MASTER-0143",
-      "category": "이유식·식기",
-      "brand": "베베락",
-      "name": "엘파 실리콘 흡착볼 세트",
-      "checkedAt": "2026-12-19",
-      "missingFields": [
-        "countryOfManufacture",
-        "officialEvidence",
-        "manufacturerOrImporter",
-        "regulatoryRegime",
-        "officialAge"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "동일 제품 공식 근거 URL",
-        "제조사 또는 수입업체",
-        "적용 안전제도",
-        "0~35개월 공식 월령"
-      ],
-      "priority": 5
-    },
-    {
       "id": "MASTER-0145",
       "category": "이유식·식기",
       "brand": "티지엠",
@@ -4153,6 +4111,28 @@
       ],
       "missingFieldLabels": [
         "제조사 또는 수입업체",
+        "Safety Korea 동일 모델 연결",
+        "동일 제품 공식 근거 URL",
+        "0~35개월 공식 월령",
+        "현재 구매 가능한 국내 판매 페이지"
+      ],
+      "priority": 5
+    },
+    {
+      "id": "TEETHER-20260801-007",
+      "category": "구강·치발기",
+      "brand": "아띠래빗",
+      "name": "토끼 치발기 글러브형 + 케이스",
+      "checkedAt": "2026-12-19",
+      "missingFields": [
+        "exactKcNumber",
+        "safetyKoreaSameModel",
+        "officialEvidence",
+        "officialAge",
+        "currentSale"
+      ],
+      "missingFieldLabels": [
+        "동일 제품 KC 인증번호",
         "Safety Korea 동일 모델 연결",
         "동일 제품 공식 근거 URL",
         "0~35개월 공식 월령",
@@ -5402,6 +5382,30 @@
         "제조사 또는 수입업체",
         "동일 제품 공식 근거 URL",
         "완제품 제조국",
+        "적용 안전제도",
+        "0~35개월 공식 월령",
+        "현재 구매 가능한 국내 판매 페이지"
+      ],
+      "priority": 6
+    },
+    {
+      "id": "MASTER-0143",
+      "category": "이유식·식기",
+      "brand": "베베락",
+      "name": "엘파 실리콘 흡착볼 세트",
+      "checkedAt": "2026-12-19",
+      "missingFields": [
+        "countryOfManufacture",
+        "officialEvidence",
+        "manufacturerOrImporter",
+        "regulatoryRegime",
+        "officialAge",
+        "currentSale"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "동일 제품 공식 근거 URL",
+        "제조사 또는 수입업체",
         "적용 안전제도",
         "0~35개월 공식 월령",
         "현재 구매 가능한 국내 판매 페이지"
