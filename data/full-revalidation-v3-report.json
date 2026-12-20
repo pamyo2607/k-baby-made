@@ -2493,28 +2493,6 @@
       "priority": 5
     },
     {
-      "id": "TOY-20260729-092",
-      "category": "완구",
-      "brand": "브라이트스타트",
-      "name": "손목자연 딸랑이 블루",
-      "checkedAt": "2026-12-08",
-      "missingFields": [
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "safetyKoreaSameModel",
-        "officialEvidence",
-        "officialAge"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "Safety Korea 동일 모델 연결",
-        "동일 제품 공식 근거 URL",
-        "0~35개월 공식 월령"
-      ],
-      "priority": 5
-    },
-    {
       "id": "TOY-20260729-173",
       "category": "완구",
       "brand": "클래식월드",
@@ -4165,6 +4143,28 @@
       "priority": 5
     },
     {
+      "id": "TEETHER-20260801-022",
+      "category": "구강·치발기",
+      "brand": "쁘띠누베",
+      "name": "실리콘 과일 치발기",
+      "checkedAt": "2026-12-20",
+      "missingFields": [
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "safetyKoreaSameModel",
+        "officialAge",
+        "officialEvidence"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "Safety Korea 동일 모델 연결",
+        "0~35개월 공식 월령",
+        "동일 제품 공식 근거 URL"
+      ],
+      "priority": 5
+    },
+    {
       "id": "TEETHER-20260801-024",
       "category": "구강·치발기",
       "brand": "마마스템",
@@ -5703,30 +5703,6 @@
       "priority": 6
     },
     {
-      "id": "TEETHER-20260801-022",
-      "category": "구강·치발기",
-      "brand": "쁘띠누베",
-      "name": "실리콘 과일 치발기",
-      "checkedAt": "2026-12-20",
-      "missingFields": [
-        "countryOfManufacture",
-        "manufacturerOrImporter",
-        "safetyKoreaSameModel",
-        "officialAge",
-        "officialEvidence",
-        "currentSale"
-      ],
-      "missingFieldLabels": [
-        "완제품 제조국",
-        "제조사 또는 수입업체",
-        "Safety Korea 동일 모델 연결",
-        "0~35개월 공식 월령",
-        "동일 제품 공식 근거 URL",
-        "현재 구매 가능한 국내 판매 페이지"
-      ],
-      "priority": 6
-    },
-    {
       "id": "TEETHER-20260801-023",
       "category": "구강·치발기",
       "brand": "마마루",
@@ -6539,6 +6515,30 @@
         "Safety Korea 동일 모델 연결",
         "현재 구매 가능한 국내 판매 페이지",
         "동일 제품 공식 근거 URL"
+      ],
+      "priority": 6
+    },
+    {
+      "id": "TOY-20260729-092",
+      "category": "완구",
+      "brand": "브라이트스타트",
+      "name": "손목자연 딸랑이 블루",
+      "checkedAt": "2026-12-20",
+      "missingFields": [
+        "countryOfManufacture",
+        "manufacturerOrImporter",
+        "safetyKoreaSameModel",
+        "officialEvidence",
+        "officialAge",
+        "currentSale"
+      ],
+      "missingFieldLabels": [
+        "완제품 제조국",
+        "제조사 또는 수입업체",
+        "Safety Korea 동일 모델 연결",
+        "동일 제품 공식 근거 URL",
+        "0~35개월 공식 월령",
+        "현재 구매 가능한 국내 판매 페이지"
       ],
       "priority": 6
     },
