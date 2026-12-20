@@ -406,9 +406,9 @@
   "resolutionComplete": false,
   "coverageVerificationComplete": false,
   "verificationComplete": false,
-  "lastRun": "2026-12-20T23:54:10+00:00",
-  "lastAuditRef": "data/revalidation-audits/20261220T235410Z.json",
-  "lastAuditSha256": "e60ca0d887af8355a51e1469a91b2e546a374c64412ba4046d8444664022a083",
+  "lastRun": "2026-12-20T23:58:03+00:00",
+  "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+  "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a",
   "results": [
     {
       "id": "MASTER-0016",
@@ -6593,10 +6593,10 @@
       "checkedAt": "2026-08-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-051",
@@ -6623,7 +6623,7 @@
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F60116361169",
         "https://search.shopping.naver.com/catalog/60116361169",
@@ -6636,10 +6636,10 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-055",
@@ -6657,10 +6657,10 @@
       "checkedAt": "2026-08-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-056",
@@ -6669,29 +6669,29 @@
       "checked": true,
       "changed": true,
       "directEvidenceUrls": [
-        "https://prod.danawa.com/info/?pcode=29574290",
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F91038810320",
+        "https://prod.danawa.com/info/?pcode=29574290",
         "https://search.shopping.naver.com/catalog/91038810320",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000818857626&siteNo=6001&salestrNo=2037"
       ],
-      "reason": "2026-12-20 구매 가능한 개별 판매 페이지와 연령 근거는 확인했으나 판매 페이지에서 동일 제품 KC 번호를 확인하지 못해 보류한다. https://prod.danawa.com/info/?pcode=29574290",
+      "reason": "2026-12-20 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F91038810320",
       "errors": [
-        "kc_number_on_sales_page"
+        "sale_inactive"
       ],
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-057",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://coupickit.com/product/WPkx9pwZ",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000559791355&siteNo=6001&salestrNo=6005",
@@ -6705,17 +6705,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-060",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F59616460291",
         "https://search.shopping.naver.com/catalog/59616460291",
@@ -6728,10 +6728,10 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-061",
@@ -6760,7 +6760,7 @@
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F60667959077",
         "https://search.shopping.naver.com/catalog/60667959077",
@@ -6775,10 +6775,10 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-063",
@@ -6796,17 +6796,17 @@
       "checkedAt": "2026-08-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-065",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F57013944820",
         "https://search.shopping.naver.com/catalog/57013944820",
@@ -6820,10 +6820,10 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-067",
@@ -6832,29 +6832,29 @@
       "checked": true,
       "changed": true,
       "directEvidenceUrls": [
-        "https://prod.danawa.com/info/?pcode=25963361",
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F60936580424",
+        "https://prod.danawa.com/info/?pcode=25963361",
         "https://search.shopping.naver.com/catalog/60936580424",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000553770171&siteNo=6001&salestrNo=6005"
       ],
-      "reason": "2026-12-20 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://prod.danawa.com/info/?pcode=25963361",
+      "reason": "2026-12-20 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F60936580424",
       "errors": [
-        "age_basis"
+        "sale_inactive"
       ],
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-069",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://playmax.co.kr/product/%ED%94%8C%EB%A0%88%EC%9D%B4%EB%A7%A5%EC%8A%A4-%ED%97%A4%EC%97%84%EC%B9%98%EB%8A%94-%EA%B1%B0%EB%B6%81%EC%9D%B4-3%EC%A2%85%EC%84%B8%ED%8A%B8-%EB%AA%A9%EC%9A%95%EB%86%80%EC%9D%B4-%EC%9E%A5%EB%82%9C%EA%B0%90-%EB%AC%BC%EB%86%80%EC%9D%B4%EC%9A%A9%ED%92%88/375/",
         "https://momiliter.co.kr/shop/item.php?it_id=1691720619",
@@ -6869,17 +6869,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-074",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsmartstore.naver.com%2Fmain%2Fproducts%2F12360906708",
         "https://smartstore.naver.com/main/products/12360906708",
@@ -6892,10 +6892,10 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-077",
@@ -6914,10 +6914,10 @@
       "checkedAt": "2026-11-26",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-079",
@@ -6935,17 +6935,17 @@
       "checkedAt": "2026-08-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-080",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F91057525934",
         "https://search.shopping.naver.com/catalog/91057525934",
@@ -6959,17 +6959,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-081",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://hansolpia.co.kr/product/%ED%88%AC%ED%82%A4%ED%86%A0%EC%9D%B4%EB%89%B4%ED%92%80%EC%96%B4%EB%A1%B1%EC%BD%94%EB%81%BC%EB%A6%AC007/4507/",
         "https://tookytoycn.com/push-pull/",
@@ -6982,17 +6982,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-082",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F91057584807",
         "https://search.shopping.naver.com/catalog/91057584807",
@@ -7006,17 +7006,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-083",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F91057607700",
         "https://search.shopping.naver.com/catalog/91057607700",
@@ -7030,17 +7030,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-084",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://coreshop.kr/",
         "https://coreshop.kr/product/detail.html",
@@ -7053,10 +7053,10 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-091",
@@ -7075,17 +7075,17 @@
       "checkedAt": "2026-08-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-094",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://toymiso.co.kr/product/%ED%94%BC%EC%97%90%EC%8A%A4%ED%83%80-%EC%98%81%EC%9C%A0%EC%95%84-%EC%82%91%EC%82%91%EC%9D%B4-%EB%94%B8%EB%9E%91%EC%9D%B4-%ED%86%A0%EB%81%BC/9285/",
         "https://www.ipoomgo.com/",
@@ -7102,17 +7102,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-095",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://toymiso.co.kr/product/%ED%94%BC%EC%97%90%EC%8A%A4%ED%83%80-%EC%98%81%EC%9C%A0%EC%95%84-%EC%82%91%EC%82%91%EC%9D%B4-%EB%94%B8%EB%9E%91%EC%9D%B4-%EC%96%91/9284/",
         "https://www.ipoomgo.com/",
@@ -7128,17 +7128,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-105",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://toymiso.com/product/detail.html?product_no=9287&cate_no=1&display_group=4",
         "https://www.ipoomgo.com/",
@@ -7155,17 +7155,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-106",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://kidsmile.co.kr/product/%EB%A6%AC%ED%8B%80%ED%81%B4%EB%9D%BC%EC%9A%B0%EB%93%9C-%EB%8B%A4%EB%8B%B4%EC%95%84-%EC%9A%95%EC%8B%A4%EA%B7%B8%EB%AC%BC%EB%A7%9D/1188/",
         "https://www.safetykorea.kr/release/certSearch",
@@ -7178,10 +7178,10 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T065924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T065924Z.json",
-      "lastAuditSha256": "39a4b2ca7ca4f9dcae0ce800a2d64dd5f3128fef68298974accfcaf7b3fcb1f1"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-107",
@@ -7200,17 +7200,17 @@
       "checkedAt": "2026-11-05",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-109",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F88450231838",
         "https://search.shopping.naver.com/catalog/88450231838",
@@ -7223,17 +7223,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-111",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://www.modoo-deal.com/products/5965596",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000570142665&siteNo=6001&salestrNo=6005"
@@ -7245,17 +7245,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-112",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://www.wrapuppro.com/partner/view/srch_imaxYtYa4zoGdly",
         "https://www.coupang.com/vp/products/8774057421",
@@ -7268,17 +7268,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-113",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://m.bunjang.co.kr/products/422558356",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000570143338&siteNo=6001&salestrNo=6005"
@@ -7290,10 +7290,10 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-120",
@@ -7302,29 +7302,29 @@
       "checked": true,
       "changed": true,
       "directEvidenceUrls": [
-        "https://www.elandmall.co.kr/s/srch?bi-from=popularKeyword&q=%EC%97%90%EB%B8%94%EB%A6%BF",
         "https://construction.danawa.com/?code=75863495",
+        "https://www.elandmall.co.kr/s/srch?bi-from=popularKeyword&q=%EC%97%90%EB%B8%94%EB%A6%BF",
         "https://m.danawa.com/product/product.html?code=75863495",
         "https://www.auction.co.kr/n/list?category=20011600"
       ],
-      "reason": "2026-12-20 판매 페이지에서 후보 KC 번호 PCX11GJP16를 확인했으나 적합·대한민국 제조·필수 인증 필드·제품 동일성 조건을 모두 충족한 Safety Korea 상세 근거를 확보하지 못해 보류한다.",
+      "reason": "2026-12-20 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://construction.danawa.com/?code=75863495",
       "errors": [
-        "ultra_strict_match"
+        "sale_inactive"
       ],
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-121",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F57730366519",
         "https://search.shopping.naver.com/catalog/57730366519",
@@ -7340,17 +7340,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-122",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F61107218000",
         "https://search.shopping.naver.com/catalog/61107218000",
@@ -7366,17 +7366,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-123",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F61237976844",
         "https://search.shopping.naver.com/catalog/61237976844",
@@ -7392,17 +7392,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-131",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://minishop.gmarket.co.kr/ssgmall/List?Category=300024100&Page=1&PageSize=60&isStarDeliveryItem=False&HasDiscount=False&HasStamp=False&IsInternationalShipping=False&MaxPrice=36000&Roles=System.String%5B%5D&NeedToGetSDBrandName=True&OnlyBoughtItem=True",
         "https://www.shoppingntmall.com/display/goods/12347258",
@@ -7416,10 +7416,10 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-132",
@@ -7438,17 +7438,17 @@
       "checkedAt": "2026-12-14",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-133",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://fallcent.com/product/tjcjo7Eqp8UkVQTx3DZny2cbAl916RGw/",
         "https://www.munchkin.com/float-play-bubbles-4-pack",
@@ -7463,10 +7463,10 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-134",
@@ -7484,17 +7484,17 @@
       "checkedAt": "2026-08-04",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-135",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://construction.danawa.com/?pcode=26615213",
         "https://prod.danawa.com/info/?pcode=26615213",
@@ -7507,17 +7507,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-137",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://construction.danawa.com/?pcode=26615810",
         "https://prod.danawa.com/info/?pcode=26615810",
@@ -7530,17 +7530,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-138",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://construction.danawa.com/?pcode=26613002",
         "https://prod.danawa.com/info/?pcode=26613002",
@@ -7553,10 +7553,10 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-140",
@@ -7575,17 +7575,17 @@
       "checkedAt": "2026-11-27",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-141",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F59695860383",
         "https://search.shopping.naver.com/catalog/59695860383",
@@ -7598,17 +7598,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-142",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://fallcent.com/product/7wzFkgsLTItYVElcgFO90GWpC4SXBykN/",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000524526377&siteNo=6001&salestrNo=6005"
@@ -7620,17 +7620,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-143",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://fallcent.com/product/7wzFkgsLTItYVElcgFO90GWpC4SXBykN/",
         "https://emart.ssg.com/item/itemView.ssg?itemId=1000524983369&siteNo=6001&salestrNo=6005"
@@ -7642,17 +7642,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-145",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://construction.danawa.com/?pcode=26612993",
         "https://prod.danawa.com/info/?pcode=26612993",
@@ -7665,17 +7665,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-146",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://construction.danawa.com/?pcode=26614832",
         "https://prod.danawa.com/info/?pcode=26614832",
@@ -7688,17 +7688,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-147",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://price.enuri.com/catalog/52842223",
         "https://www.enuri.com/detail.jsp?modelno=52842223",
@@ -7713,17 +7713,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-148",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://construction.danawa.com/?pcode=26480735",
         "https://prod.danawa.com/info/?pcode=26480735",
@@ -7736,17 +7736,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-149",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://construction.danawa.com/?pcode=26479904",
         "https://prod.danawa.com/info/?pcode=26479904",
@@ -7759,17 +7759,17 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-150",
       "finalDecision": "보류",
       "resolved": false,
       "checked": true,
-      "changed": true,
+      "changed": false,
       "directEvidenceUrls": [
         "https://price.enuri.com/catalog/52842006",
         "https://www.enuri.com/detail.jsp?modelno=52842006",
@@ -7784,10 +7784,10 @@
       "checkedAt": "2026-12-20",
       "attemptCount": 1,
       "auditRefs": [
-        "data/revalidation-audits/20261220T070924Z.json"
+        "data/revalidation-audits/20261220T235803Z.json"
       ],
-      "lastAuditRef": "data/revalidation-audits/20261220T070924Z.json",
-      "lastAuditSha256": "92429c704dd7c3c1777fc5bc0fcd55aa436b1cad3d940ec7c259195b9ab11e9b"
+      "lastAuditRef": "data/revalidation-audits/20261220T235803Z.json",
+      "lastAuditSha256": "aaa2666375d2bf48c89865853a6c8aef8012bfbccc01c06138e2ef5dfb8a693a"
     },
     {
       "id": "TOY-20260729-151",
