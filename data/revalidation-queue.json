@@ -1876,26 +1876,6 @@
     "priority": 4
   },
   {
-    "id": "MASTER-0138",
-    "category": "구강·치발기",
-    "brand": "앙쥬",
-    "name": "치발기 3종 세트",
-    "checkedAt": "2026-12-24",
-    "missingFields": [
-      "countryOfManufacture",
-      "manufacturerOrImporter",
-      "exactKcNumber",
-      "safetyKoreaSameModel"
-    ],
-    "missingFieldLabels": [
-      "완제품 제조국",
-      "제조사 또는 수입업체",
-      "동일 제품 KC 인증번호",
-      "Safety Korea 동일 모델 연결"
-    ],
-    "priority": 4
-  },
-  {
     "id": "MASTER-0142",
     "category": "이유식·식기",
     "brand": "마더스콘",
@@ -3363,6 +3343,28 @@
       "Safety Korea 동일 모델 연결",
       "동일 제품 공식 근거 URL",
       "동일 제품 KC 인증번호",
+      "0~35개월 공식 월령"
+    ],
+    "priority": 5
+  },
+  {
+    "id": "MASTER-0138",
+    "category": "구강·치발기",
+    "brand": "앙쥬",
+    "name": "치발기 3종 세트",
+    "checkedAt": "2026-12-24",
+    "missingFields": [
+      "countryOfManufacture",
+      "manufacturerOrImporter",
+      "exactKcNumber",
+      "safetyKoreaSameModel",
+      "officialAge"
+    ],
+    "missingFieldLabels": [
+      "완제품 제조국",
+      "제조사 또는 수입업체",
+      "동일 제품 KC 인증번호",
+      "Safety Korea 동일 모델 연결",
       "0~35개월 공식 월령"
     ],
     "priority": 5
@@ -7678,32 +7680,6 @@
     "priority": 7
   },
   {
-    "id": "TOY-20260729-167",
-    "category": "완구",
-    "brand": "플레이베이비",
-    "name": "2in1 휠 피아노 체육관 걸음마 핑크",
-    "checkedAt": "2026-12-17",
-    "missingFields": [
-      "countryOfManufacture",
-      "manufacturerOrImporter",
-      "exactKcNumber",
-      "safetyKoreaSameModel",
-      "officialAge",
-      "currentSale",
-      "officialEvidence"
-    ],
-    "missingFieldLabels": [
-      "완제품 제조국",
-      "제조사 또는 수입업체",
-      "동일 제품 KC 인증번호",
-      "Safety Korea 동일 모델 연결",
-      "0~35개월 공식 월령",
-      "현재 구매 가능한 국내 판매 페이지",
-      "동일 제품 공식 근거 URL"
-    ],
-    "priority": 7
-  },
-  {
     "id": "MASTER-0134",
     "category": "구강·치발기",
     "brand": "심통",
@@ -8150,6 +8126,32 @@
     "category": "완구",
     "brand": "플레이맥스",
     "name": "헤엄치는 게",
+    "checkedAt": "2026-12-24",
+    "missingFields": [
+      "countryOfManufacture",
+      "manufacturerOrImporter",
+      "exactKcNumber",
+      "safetyKoreaSameModel",
+      "officialAge",
+      "currentSale",
+      "officialEvidence"
+    ],
+    "missingFieldLabels": [
+      "완제품 제조국",
+      "제조사 또는 수입업체",
+      "동일 제품 KC 인증번호",
+      "Safety Korea 동일 모델 연결",
+      "0~35개월 공식 월령",
+      "현재 구매 가능한 국내 판매 페이지",
+      "동일 제품 공식 근거 URL"
+    ],
+    "priority": 7
+  },
+  {
+    "id": "TOY-20260729-167",
+    "category": "완구",
+    "brand": "플레이베이비",
+    "name": "2in1 휠 피아노 체육관 걸음마 핑크",
     "checkedAt": "2026-12-24",
     "missingFields": [
       "countryOfManufacture",
