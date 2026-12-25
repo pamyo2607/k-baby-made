@@ -10,7 +10,7 @@
     "manufacturerOrImporter": 299,
     "currentSale": 231,
     "safetyKoreaSameModel": 219,
-    "officialAge": 202,
+    "officialAge": 203,
     "exactKcNumber": 196,
     "regulatoryRegime": 38
   },
@@ -413,24 +413,6 @@
         "0~35개월 공식 월령",
         "제조사 또는 수입업체",
         "동일 제품 공식 근거 URL"
-      ],
-      "priority": 3
-    },
-    {
-      "id": "MASTER-0040",
-      "category": "위생·기저귀",
-      "brand": "코멧",
-      "name": "시그니처 아기물티슈 엠보싱 캡형",
-      "checkedAt": "2026-12-25",
-      "missingFields": [
-        "manufacturerOrImporter",
-        "countryOfManufacture",
-        "regulatoryRegime"
-      ],
-      "missingFieldLabels": [
-        "제조사 또는 수입업체",
-        "완제품 제조국",
-        "적용 안전제도"
       ],
       "priority": 3
     },
@@ -1357,6 +1339,26 @@
         "제조사 또는 수입업체",
         "현재 구매 가능한 국내 판매 페이지",
         "동일 제품 공식 근거 URL"
+      ],
+      "priority": 4
+    },
+    {
+      "id": "MASTER-0040",
+      "category": "위생·기저귀",
+      "brand": "코멧",
+      "name": "시그니처 아기물티슈 엠보싱 캡형",
+      "checkedAt": "2026-12-25",
+      "missingFields": [
+        "manufacturerOrImporter",
+        "countryOfManufacture",
+        "regulatoryRegime",
+        "officialAge"
+      ],
+      "missingFieldLabels": [
+        "제조사 또는 수입업체",
+        "완제품 제조국",
+        "적용 안전제도",
+        "0~35개월 공식 월령"
       ],
       "priority": 4
     },
