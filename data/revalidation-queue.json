@@ -2276,46 +2276,6 @@
     "priority": 4
   },
   {
-    "id": "TOY-20260729-001",
-    "category": "완구",
-    "brand": "베이비쥬",
-    "name": "안심 우주선딸랑이",
-    "checkedAt": "2026-12-26",
-    "missingFields": [
-      "countryOfManufacture",
-      "exactKcNumber",
-      "safetyKoreaSameModel",
-      "officialEvidence"
-    ],
-    "missingFieldLabels": [
-      "완제품 제조국",
-      "동일 제품 KC 인증번호",
-      "Safety Korea 동일 모델 연결",
-      "동일 제품 공식 근거 URL"
-    ],
-    "priority": 4
-  },
-  {
-    "id": "TOY-20260729-023",
-    "category": "완구",
-    "brand": "마야오가닉",
-    "name": "버디래틀",
-    "checkedAt": "2026-12-26",
-    "missingFields": [
-      "countryOfManufacture",
-      "exactKcNumber",
-      "safetyKoreaSameModel",
-      "officialEvidence"
-    ],
-    "missingFieldLabels": [
-      "완제품 제조국",
-      "동일 제품 KC 인증번호",
-      "Safety Korea 동일 모델 연결",
-      "동일 제품 공식 근거 URL"
-    ],
-    "priority": 4
-  },
-  {
     "id": "TOY-20260729-034",
     "category": "완구",
     "brand": "스윗하트",
@@ -4218,24 +4178,24 @@
     "priority": 5
   },
   {
-    "id": "TEETHER-20260801-020",
+    "id": "TEETHER-20260801-022",
     "category": "구강·치발기",
-    "brand": "베이비바나나",
-    "name": "실리콘 바나나 치발기",
+    "brand": "쁘띠누베",
+    "name": "실리콘 과일 치발기",
     "checkedAt": "2026-12-26",
     "missingFields": [
       "countryOfManufacture",
-      "exactKcNumber",
+      "manufacturerOrImporter",
       "safetyKoreaSameModel",
-      "officialEvidence",
-      "officialAge"
+      "officialAge",
+      "officialEvidence"
     ],
     "missingFieldLabels": [
       "완제품 제조국",
-      "동일 제품 KC 인증번호",
+      "제조사 또는 수입업체",
       "Safety Korea 동일 모델 연결",
-      "동일 제품 공식 근거 URL",
-      "0~35개월 공식 월령"
+      "0~35개월 공식 월령",
+      "동일 제품 공식 근거 URL"
     ],
     "priority": 5
   },
@@ -4280,6 +4240,28 @@
       "동일 제품 공식 근거 URL",
       "동일 제품 KC 인증번호",
       "0~35개월 공식 월령"
+    ],
+    "priority": 5
+  },
+  {
+    "id": "TOY-20260729-001",
+    "category": "완구",
+    "brand": "베이비쥬",
+    "name": "안심 우주선딸랑이",
+    "checkedAt": "2026-12-26",
+    "missingFields": [
+      "countryOfManufacture",
+      "exactKcNumber",
+      "safetyKoreaSameModel",
+      "officialEvidence",
+      "currentSale"
+    ],
+    "missingFieldLabels": [
+      "완제품 제조국",
+      "동일 제품 KC 인증번호",
+      "Safety Korea 동일 모델 연결",
+      "동일 제품 공식 근거 URL",
+      "현재 구매 가능한 국내 판매 페이지"
     ],
     "priority": 5
   },
@@ -4372,6 +4354,28 @@
     "priority": 5
   },
   {
+    "id": "TOY-20260729-023",
+    "category": "완구",
+    "brand": "마야오가닉",
+    "name": "버디래틀",
+    "checkedAt": "2026-12-26",
+    "missingFields": [
+      "countryOfManufacture",
+      "exactKcNumber",
+      "safetyKoreaSameModel",
+      "officialEvidence",
+      "currentSale"
+    ],
+    "missingFieldLabels": [
+      "완제품 제조국",
+      "동일 제품 KC 인증번호",
+      "Safety Korea 동일 모델 연결",
+      "동일 제품 공식 근거 URL",
+      "현재 구매 가능한 국내 판매 페이지"
+    ],
+    "priority": 5
+  },
+  {
     "id": "TOY-20260729-032",
     "category": "완구",
     "brand": "스윗하트",
@@ -4412,28 +4416,6 @@
       "Safety Korea 동일 모델 연결",
       "현재 구매 가능한 국내 판매 페이지",
       "동일 제품 공식 근거 URL"
-    ],
-    "priority": 5
-  },
-  {
-    "id": "TOY-20260729-058",
-    "category": "완구",
-    "brand": "해피플레이",
-    "name": "헤엄치는 파닥파닥 거북이 그린",
-    "checkedAt": "2026-12-26",
-    "missingFields": [
-      "countryOfManufacture",
-      "manufacturerOrImporter",
-      "safetyKoreaSameModel",
-      "officialEvidence",
-      "exactKcNumber"
-    ],
-    "missingFieldLabels": [
-      "완제품 제조국",
-      "제조사 또는 수입업체",
-      "Safety Korea 동일 모델 연결",
-      "동일 제품 공식 근거 URL",
-      "동일 제품 KC 인증번호"
     ],
     "priority": 5
   },
@@ -5566,25 +5548,25 @@
     "priority": 6
   },
   {
-    "id": "TEETHER-20260801-022",
+    "id": "TEETHER-20260801-020",
     "category": "구강·치발기",
-    "brand": "쁘띠누베",
-    "name": "실리콘 과일 치발기",
+    "brand": "베이비바나나",
+    "name": "실리콘 바나나 치발기",
     "checkedAt": "2026-12-26",
     "missingFields": [
       "countryOfManufacture",
-      "manufacturerOrImporter",
+      "exactKcNumber",
       "safetyKoreaSameModel",
-      "officialAge",
       "officialEvidence",
+      "officialAge",
       "currentSale"
     ],
     "missingFieldLabels": [
       "완제품 제조국",
-      "제조사 또는 수입업체",
+      "동일 제품 KC 인증번호",
       "Safety Korea 동일 모델 연결",
-      "0~35개월 공식 월령",
       "동일 제품 공식 근거 URL",
+      "0~35개월 공식 월령",
       "현재 구매 가능한 국내 판매 페이지"
     ],
     "priority": 6
@@ -6090,6 +6072,30 @@
       "Safety Korea 동일 모델 연결",
       "현재 구매 가능한 국내 판매 페이지",
       "동일 제품 공식 근거 URL"
+    ],
+    "priority": 6
+  },
+  {
+    "id": "TOY-20260729-058",
+    "category": "완구",
+    "brand": "해피플레이",
+    "name": "헤엄치는 파닥파닥 거북이 그린",
+    "checkedAt": "2026-12-26",
+    "missingFields": [
+      "countryOfManufacture",
+      "manufacturerOrImporter",
+      "safetyKoreaSameModel",
+      "officialEvidence",
+      "exactKcNumber",
+      "currentSale"
+    ],
+    "missingFieldLabels": [
+      "완제품 제조국",
+      "제조사 또는 수입업체",
+      "Safety Korea 동일 모델 연결",
+      "동일 제품 공식 근거 URL",
+      "동일 제품 KC 인증번호",
+      "현재 구매 가능한 국내 판매 페이지"
     ],
     "priority": 6
   },
