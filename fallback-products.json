@@ -30888,14 +30888,14 @@
     "name": "써밋 아기물티슈 퍼플",
     "status": "보류",
     "countryOfManufacture": "대한민국",
-    "saleStatus": "현재 구매 가능",
+    "saleStatus": "구매 기능 확인 불가",
     "ageRange": "확인 중",
     "ageEvidence": "0~35개월 공식 연령 근거 없음",
     "kcApplicable": "위생용품관리법 관리 대상",
     "kcNumber": "KC 번호 대신 위생용품 법정관리 정보 확인",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.kurly.com/goods/1001725383",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.kurly.com/goods/1001725383",
     "officialUrls": [
       "https://www.kurly.com/goods/1001725383",
       "https://www.elandmall.co.kr/i/item?itemNo=2507000309&lowerVendNo=LV23002868",
@@ -30927,7 +30927,8 @@
     "revalidationMissingFields": [
       "officialAge",
       "manufacturerOrImporter",
-      "officialEvidence"
+      "officialEvidence",
+      "currentSale"
     ],
     "revalidationQueries": [
       "\"스마트에코\" \"써밋 아기물티슈 퍼플\"",
@@ -30972,7 +30973,7 @@
     "revalidationResolved": false,
     "strict419Applied": true,
     "strict419Status": "추가 확인 중",
-    "revalidationState": "0~35개월 공식 연령 근거 추가 확인 필요",
+    "revalidationState": "구매 기능 확인 불가 · 공식 근거 추가 확인 필요",
     "canonicalProductId": "MASTER-0037"
   },
   {
@@ -31294,13 +31295,13 @@
     "status": "보류",
     "countryOfManufacture": "대한민국 🇰🇷",
     "saleStatus": "현재 구매 가능",
-    "ageRange": "확인 중",
-    "ageEvidence": "0~35개월 공식 연령 근거 없음",
+    "ageRange": "0개월 이상",
+    "ageEvidence": "공식 판매 페이지: 신생아",
     "kcApplicable": "위생용품관리법 관리 대상",
     "kcNumber": "KC 번호 대신 위생용품 법정관리 정보 확인",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://timing.im/product/XbnVn-eIiUJ7GEn31BSR6Q6VzJexRly6rZFh4domoy8",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 구매 가능한 개별 판매 페이지와 연령 근거는 확인했다. 이 제품군에는 어린이제품 KC 번호를 일괄 적용하지 않고, 해당 법령의 제조국·제조사/수입사·안전제도 공식 근거를 추가 확인할 때까지 보류한다. https://timing.im/product/XbnVn-eIiUJ7GEn31BSR6Q6VzJexRly6rZFh4domoy8",
     "officialUrls": [
       "https://timing.im/product/XbnVn-eIiUJ7GEn31BSR6Q6VzJexRly6rZFh4domoy8",
       "https://cashflowa.mycafe24.com/%EC%BD%94%EB%A9%A7-%EC%A0%80%EC%9E%90%EA%B7%B9-%EC%8B%9C%EA%B7%B8%EB%8B%88%EC%B2%98-%EC%95%84%EA%B8%B0%EB%AC%BC%ED%8B%B0%EC%8A%88-%EC%97%A0%EB%B3%B4%EC%8B%B1-%EC%BA%A1%ED%98%95-%EB%8D%94%EB%A7%88/",
@@ -31335,8 +31336,7 @@
     "revalidationMissingFields": [
       "manufacturerOrImporter",
       "countryOfManufacture",
-      "regulatoryRegime",
-      "officialAge"
+      "regulatoryRegime"
     ],
     "revalidationQueries": [
       "\"코멧\" \"시그니처 아기물티슈 엠보싱 캡형\"",
@@ -31417,7 +31417,7 @@
     "revalidationResolved": false,
     "strict419Applied": true,
     "strict419Status": "추가 확인 중",
-    "revalidationState": "0~35개월 공식 연령 근거 추가 확인 필요",
+    "revalidationState": "법령별 비KC 공식 근거 추가 확인 필요",
     "canonicalProductId": "MASTER-0040"
   },
   {
@@ -31635,8 +31635,8 @@
     "kcApplicable": "위생용품관리법 관리 대상",
     "kcNumber": "KC 번호 대신 위생용품 법정관리 정보 확인",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.hansbiz.co.kr/news/articleView.html?idxno=20492",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.hansbiz.co.kr/news/articleView.html?idxno=20492",
     "officialUrls": [
       "https://www.hansbiz.co.kr/news/articleView.html?idxno=20492",
       "https://conyhub.kr/products/311312/",
@@ -32006,8 +32006,8 @@
     "kcApplicable": "위생용품관리법 관리 대상",
     "kcNumber": "KC 번호 대신 위생용품 법정관리 정보 확인",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://fallcent.com/product/Lcc9JO0JlEZ2yRkO9xowKg57CGI8YsNu/",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://fallcent.com/product/Lcc9JO0JlEZ2yRkO9xowKg57CGI8YsNu/",
     "officialUrls": [
       "https://fallcent.com/product/Lcc9JO0JlEZ2yRkO9xowKg57CGI8YsNu/",
       "https://pusandate.com/2133",
@@ -32237,8 +32237,8 @@
     "kcType": "",
     "testInstitute": "",
     "saleUrls": [
-      "https://www.elandmall.co.kr/i/item?itemNo=2303024498&lowerVendNo=LV23037037",
       "https://prod.danawa.com/info/?pcode=20848904",
+      "https://www.elandmall.co.kr/i/item?itemNo=2303024498&lowerVendNo=LV23037037",
       "https://buyaimall.com/%EA%B7%B8%EB%A1%9C%EB%AF%B8%EB%AF%B8-%EC%B6%94%EB%B9%A8%EB%8C%80-%EC%B6%94%EC%B2%9C-%EA%B7%B8%EB%A1%9C%EB%AF%B8%EB%AF%B8-ppsu-%EB%B9%A8%EB%8C%80%EC%BB%B5%EC%B6%94%EB%8C%80%EB%A1%B1-%ED%8F%AC%ED%95%A8/"
     ],
     "estimatedRank": "미공개",
@@ -32253,17 +32253,17 @@
     "name": "PPSU 다크시리즈 빨대컵 200ml + 스트랩",
     "status": "보류",
     "countryOfManufacture": "미확인 ❓",
-    "saleStatus": "현재 구매 불가",
+    "saleStatus": "현재 구매 가능",
     "ageRange": "확인 중",
     "ageEvidence": "0~35개월 공식 연령 근거 없음",
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.elandmall.co.kr/i/item?itemNo=2303024498&lowerVendNo=LV23037037",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://prod.danawa.com/info/?pcode=20848904",
     "officialUrls": [
-      "https://www.elandmall.co.kr/i/item?itemNo=2303024498&lowerVendNo=LV23037037",
       "https://prod.danawa.com/info/?pcode=20848904",
+      "https://www.elandmall.co.kr/i/item?itemNo=2303024498&lowerVendNo=LV23037037",
       "https://buyaimall.com/%EA%B7%B8%EB%A1%9C%EB%AF%B8%EB%AF%B8-%EC%B6%94%EB%B9%A8%EB%8C%80-%EC%B6%94%EC%B2%9C-%EA%B7%B8%EB%A1%9C%EB%AF%B8%EB%AF%B8-ppsu-%EB%B9%A8%EB%8C%80%EC%BB%B5%EC%B6%94%EB%8C%80%EB%A1%B1-%ED%8F%AC%ED%95%A8/"
     ],
     "quality": "추가 확인 필요",
@@ -32292,8 +32292,7 @@
       "officialEvidence",
       "manufacturerOrImporter",
       "regulatoryRegime",
-      "officialAge",
-      "currentSale"
+      "officialAge"
     ],
     "revalidationQueries": [
       "\"그로미미\" \"PPSU 다크시리즈 빨대컵 200ml + 스트랩\"",
@@ -32368,7 +32367,7 @@
     "revalidationResolved": true,
     "strict419Applied": true,
     "strict419Status": "추가 확인 중",
-    "revalidationState": "현재 구매 불가 · 공식 근거 추가 확인 필요",
+    "revalidationState": "0~35개월 공식 연령 근거 추가 확인 필요",
     "canonicalProductId": "MASTER-0046"
   },
   {
@@ -32496,8 +32495,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://kidikidi.elandmall.co.kr/i/item?itemNo=2306247360&lowerVendNo=LV23037037",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://kidikidi.elandmall.co.kr/i/item?itemNo=2306247360&lowerVendNo=LV23037037",
     "officialUrls": [
       "https://kidikidi.elandmall.co.kr/i/item?itemNo=2306247360&lowerVendNo=LV23037037",
       "https://www.elandmall.co.kr/i/item?itemNo=2306247360&lowerVendNo=LV23037037",
@@ -32739,8 +32738,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://hotdealview.com/product/live-coupang-8723908871",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://hotdealview.com/product/live-coupang-8723908871",
     "officialUrls": [
       "https://hotdealview.com/product/live-coupang-8723908871",
       "https://www.ggulcoupon.com/products/cmjrpcyjm00138vwv1jqvcljh"
@@ -32972,8 +32971,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.kolonmall.com/Product/K1681286265475069NO01",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.kolonmall.com/Product/K1681286265475069NO01",
     "officialUrls": [
       "https://www.kolonmall.com/Product/K1681286265475069NO01",
       "https://www.kolonmall.com/Product/K1681286265475069IV01",
@@ -33167,8 +33166,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://fallcent.com/product/4rxZyHsXOfCItWmwHuF8DAzhv9klcqi1/",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://fallcent.com/product/4rxZyHsXOfCItWmwHuF8DAzhv9klcqi1/",
     "officialUrls": [
       "https://fallcent.com/product/4rxZyHsXOfCItWmwHuF8DAzhv9klcqi1/",
       "https://lietokorea.com/",
@@ -33387,8 +33386,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://fallcent.com/product/lplhbZiNW32eSTRK4FjywbzqnrspU9GV/",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://fallcent.com/product/lplhbZiNW32eSTRK4FjywbzqnrspU9GV/",
     "officialUrls": [
       "https://fallcent.com/product/lplhbZiNW32eSTRK4FjywbzqnrspU9GV/",
       "https://prod.danawa.com/info/?pcode=40587779",
@@ -33882,8 +33881,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://momiliter.co.kr/shop/item.php?it_id=1733118484",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://momiliter.co.kr/shop/item.php?it_id=1733118484",
     "officialUrls": [
       "https://momiliter.co.kr/shop/item.php?it_id=1733118484",
       "https://fallcent.com/product/1wSP9aoFRpyuJV9bm2fDaCiKzLYdGB8s/"
@@ -34129,8 +34128,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://ubmom.cafe24.com/product/list.html?cate_no=48",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://ubmom.cafe24.com/product/list.html?cate_no=48",
     "officialUrls": [
       "https://ubmom.cafe24.com/product/list.html?cate_no=48",
       "https://www.ubmom.com/",
@@ -34461,8 +34460,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-26",
-    "reason": "2026-12-26 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://prod.danawa.com/info/?pcode=35305055",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://prod.danawa.com/info/?pcode=35305055",
     "officialUrls": [
       "https://prod.danawa.com/info/?pcode=35305055",
       "https://www.lfmall.co.kr/app/product/T952XX00017",
@@ -34588,8 +34587,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 구매 가능한 개별 판매 페이지와 연령 근거는 확인했다. 이 제품군에는 어린이제품 KC 번호를 일괄 적용하지 않고, 해당 법령의 제조국·제조사/수입사·안전제도 공식 근거를 추가 확인할 때까지 보류한다. https://timing.im/product/onC-JNweRaD2wirOnvC9NJhOWnyHL7k1an9u583CKVg",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 구매 가능한 개별 판매 페이지와 연령 근거는 확인했다. 이 제품군에는 어린이제품 KC 번호를 일괄 적용하지 않고, 해당 법령의 제조국·제조사/수입사·안전제도 공식 근거를 추가 확인할 때까지 보류한다. https://timing.im/product/onC-JNweRaD2wirOnvC9NJhOWnyHL7k1an9u583CKVg",
     "officialUrls": [
       "https://timing.im/product/onC-JNweRaD2wirOnvC9NJhOWnyHL7k1an9u583CKVg",
       "https://fallcent.com/product/LX4y3O0JlEZ2yRkO9xowKg57CGI8YsNu/?from=recommend",
@@ -34803,8 +34802,8 @@
     "kcType": "",
     "testInstitute": "",
     "saleUrls": [
-      "https://construction.danawa.com/?pcode=29496860",
       "https://prod.danawa.com/info/?pcode=29496860",
+      "https://construction.danawa.com/?pcode=29496860",
       "https://fallcent.com/product/BfXJlxbuXfHVSoMdLyEYJeWhOsCFURPB/"
     ],
     "estimatedRank": "미공개",
@@ -34819,17 +34818,17 @@
     "name": "PPSU 이지유 간편 빨대컵 2단계",
     "status": "보류",
     "countryOfManufacture": "미확인 ❓",
-    "saleStatus": "구매 기능 확인 불가",
+    "saleStatus": "현재 구매 가능",
     "ageRange": "확인 중",
     "ageEvidence": "0~35개월 공식 연령 근거 없음",
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://construction.danawa.com/?pcode=29496860",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://prod.danawa.com/info/?pcode=29496860",
     "officialUrls": [
-      "https://construction.danawa.com/?pcode=29496860",
       "https://prod.danawa.com/info/?pcode=29496860",
+      "https://construction.danawa.com/?pcode=29496860",
       "https://fallcent.com/product/BfXJlxbuXfHVSoMdLyEYJeWhOsCFURPB/"
     ],
     "quality": "추가 확인 필요",
@@ -34858,8 +34857,7 @@
       "officialEvidence",
       "manufacturerOrImporter",
       "regulatoryRegime",
-      "officialAge",
-      "currentSale"
+      "officialAge"
     ],
     "revalidationQueries": [
       "\"하이비\" \"PPSU 이지유 간편 빨대컵 2단계\"",
@@ -34905,7 +34903,7 @@
     "revalidationResolved": false,
     "strict419Applied": true,
     "strict419Status": "추가 확인 중",
-    "revalidationState": "구매 기능 확인 불가 · 공식 근거 추가 확인 필요",
+    "revalidationState": "0~35개월 공식 연령 근거 추가 확인 필요",
     "canonicalProductId": "MASTER-0063"
   },
   {
@@ -34942,8 +34940,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 구매 가능한 개별 판매 페이지와 연령 근거는 확인했다. 이 제품군에는 어린이제품 KC 번호를 일괄 적용하지 않고, 해당 법령의 제조국·제조사/수입사·안전제도 공식 근거를 추가 확인할 때까지 보류한다. https://price.enuri.com/catalog/106887085",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 구매 가능한 개별 판매 페이지와 연령 근거는 확인했다. 이 제품군에는 어린이제품 KC 번호를 일괄 적용하지 않고, 해당 법령의 제조국·제조사/수입사·안전제도 공식 근거를 추가 확인할 때까지 보류한다. https://price.enuri.com/catalog/106887085",
     "officialUrls": [
       "https://price.enuri.com/catalog/106887085",
       "https://www.enuri.com/detail.jsp?modelno=106887085",
@@ -35120,8 +35118,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 구매 가능한 개별 판매 페이지와 연령 근거는 확인했다. 이 제품군에는 어린이제품 KC 번호를 일괄 적용하지 않고, 해당 법령의 제조국·제조사/수입사·안전제도 공식 근거를 추가 확인할 때까지 보류한다. https://timing.im/product/ufeA_vblsiG6yXJ0bwU7DtX1aZdenSdlKtKijUD52y8",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 구매 가능한 개별 판매 페이지와 연령 근거는 확인했다. 이 제품군에는 어린이제품 KC 번호를 일괄 적용하지 않고, 해당 법령의 제조국·제조사/수입사·안전제도 공식 근거를 추가 확인할 때까지 보류한다. https://timing.im/product/ufeA_vblsiG6yXJ0bwU7DtX1aZdenSdlKtKijUD52y8",
     "officialUrls": [
       "https://timing.im/product/ufeA_vblsiG6yXJ0bwU7DtX1aZdenSdlKtKijUD52y8",
       "https://kidikidi.elandmall.co.kr/i/item?itemNo=2106031382&lowerVendNo=LV20025870",
@@ -35289,8 +35287,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://blog.naver.com/PostView.naver?blogId=uni_1119&logNo=223009820246&redirect=Dlog&widgetTypeCall=true&noTrackingCode=true&directAccess=false",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://blog.naver.com/PostView.naver?blogId=uni_1119&logNo=223009820246&redirect=Dlog&widgetTypeCall=true&noTrackingCode=true&directAccess=false",
     "officialUrls": [
       "https://blog.naver.com/PostView.naver?blogId=uni_1119&logNo=223009820246&redirect=Dlog&widgetTypeCall=true&noTrackingCode=true&directAccess=false",
       "https://a.artechnic.co.kr/10991",
@@ -35708,8 +35706,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://m.bunjang.co.kr/products/216107129",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://m.bunjang.co.kr/products/216107129",
     "officialUrls": [
       "https://m.bunjang.co.kr/products/216107129",
       "https://a.artechnic.co.kr/9865"
@@ -36708,8 +36706,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://kidikidi.elandmall.co.kr/i/item?itemNo=2205724780",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://kidikidi.elandmall.co.kr/i/item?itemNo=2205724780",
     "officialUrls": [
       "https://kidikidi.elandmall.co.kr/i/item?itemNo=2205724780",
       "https://newsmeta.kr/13590/",
@@ -37252,8 +37250,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://m.tackaon.com/product/list.html?cate_no=65",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://m.tackaon.com/product/list.html?cate_no=65",
     "officialUrls": [
       "https://m.tackaon.com/product/list.html?cate_no=65",
       "https://fallcent.com/product/IrgoEKrCtB7RzK6sVNDYyeh1TpwnfgEZ/",
@@ -37415,8 +37413,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.kurly.com/goods/1001423035",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.kurly.com/goods/1001423035",
     "officialUrls": [
       "https://www.kurly.com/goods/1001423035",
       "https://fallcent.com/product/twB8d7Eqp8UkVQTx3DZny2cbAl916RGw/",
@@ -38260,8 +38258,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://momiliter.co.kr/shop/item.php?it_id=1722846471",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://momiliter.co.kr/shop/item.php?it_id=1722846471",
     "officialUrls": [
       "https://momiliter.co.kr/shop/item.php?it_id=1722846471",
       "https://www.moyuum.com/_vir0001/process/shopmain.asp?iniCategory=1340&thisCategory=1340",
@@ -38610,14 +38608,14 @@
     "name": "실리콘 이유식스푼 세트",
     "status": "보류",
     "countryOfManufacture": "미확인 ❓",
-    "saleStatus": "현재 구매 가능",
+    "saleStatus": "구매 기능 확인 불가",
     "ageRange": "확인 중",
     "ageEvidence": "0~35개월 공식 연령 근거 없음",
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.kurly.com/goods/1001183062",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.kurly.com/goods/1001183062",
     "officialUrls": [
       "https://www.kurly.com/goods/1001183062",
       "https://www.enuri.com/detail.jsp?modelno=24780233",
@@ -38648,7 +38646,8 @@
       "countryOfManufacture",
       "manufacturerOrImporter",
       "officialEvidence",
-      "officialAge"
+      "officialAge",
+      "currentSale"
     ],
     "revalidationQueries": [
       "\"쁘띠누베\" \"실리콘 이유식스푼 세트\"",
@@ -38705,7 +38704,7 @@
     "revalidationResolved": true,
     "strict419Applied": true,
     "strict419Status": "추가 확인 중",
-    "revalidationState": "0~35개월 공식 연령 근거 추가 확인 필요",
+    "revalidationState": "구매 기능 확인 불가 · 공식 근거 추가 확인 필요",
     "canonicalProductId": "MASTER-0091"
   },
   {
@@ -38851,14 +38850,14 @@
     "name": "크림 실리콘 이유식스푼 2종세트",
     "status": "보류",
     "countryOfManufacture": "대한민국",
-    "saleStatus": "현재 구매 가능",
+    "saleStatus": "구매 기능 확인 불가",
     "ageRange": "확인 중",
     "ageEvidence": "0~35개월 공식 연령 근거 없음",
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.kurly.com/goods/1002059516",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.kurly.com/goods/1002059516",
     "officialUrls": [
       "https://www.kurly.com/goods/1002059516"
     ],
@@ -38886,7 +38885,8 @@
     "revalidationMissingFields": [
       "officialAge",
       "manufacturerOrImporter",
-      "officialEvidence"
+      "officialEvidence",
+      "currentSale"
     ],
     "revalidationQueries": [
       "\"실리만\" \"크림 실리콘 이유식스푼 2종세트\"",
@@ -38925,7 +38925,7 @@
     "revalidationResolved": false,
     "strict419Applied": true,
     "strict419Status": "추가 확인 중",
-    "revalidationState": "0~35개월 공식 연령 근거 추가 확인 필요",
+    "revalidationState": "구매 기능 확인 불가 · 공식 근거 추가 확인 필요",
     "canonicalProductId": "MASTER-0093"
   },
   {
@@ -40946,14 +40946,14 @@
     "name": "이중밀폐 이유식 큐브 6구",
     "status": "보류",
     "countryOfManufacture": "대한민국 🇰🇷",
-    "saleStatus": "현재 구매 가능",
+    "saleStatus": "구매 기능 확인 불가",
     "ageRange": "확인 중",
     "ageEvidence": "0~35개월 공식 연령 근거 없음",
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.kurly.com/goods/1000429275",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.kurly.com/goods/1000429275",
     "officialUrls": [
       "https://www.kurly.com/goods/1000429275",
       "https://fallcent.com/product/lUHM8ZiNW32eSTRK4FjywbzqnrspU9GV/",
@@ -40991,7 +40991,8 @@
     "revalidationMissingFields": [
       "officialAge",
       "manufacturerOrImporter",
-      "officialEvidence"
+      "officialEvidence",
+      "currentSale"
     ],
     "revalidationQueries": [
       "\"모윰\" \"이중밀폐 이유식 큐브 6구\"",
@@ -41108,7 +41109,7 @@
     "revalidationResolved": true,
     "strict419Applied": true,
     "strict419Status": "추가 확인 중",
-    "revalidationState": "0~35개월 공식 연령 근거 추가 확인 필요",
+    "revalidationState": "구매 기능 확인 불가 · 공식 근거 추가 확인 필요",
     "canonicalProductId": "MASTER-0111"
   },
   {
@@ -41541,14 +41542,14 @@
     "name": "이중 밀폐 실리콘 큐브 6구",
     "status": "보류",
     "countryOfManufacture": "대한민국 🇰🇷",
-    "saleStatus": "현재 구매 가능",
+    "saleStatus": "구매 기능 확인 불가",
     "ageRange": "확인 중",
     "ageEvidence": "0~35개월 공식 연령 근거 없음",
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.kurly.com/goods/1000429275",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.kurly.com/goods/1000429275",
     "officialUrls": [
       "https://www.kurly.com/goods/1000429275",
       "https://fallcent.com/product/gqtJMTaTjBJ9CVbLo017lfthYkQqxuNe/",
@@ -41578,7 +41579,8 @@
     "revalidationMissingFields": [
       "officialAge",
       "manufacturerOrImporter",
-      "officialEvidence"
+      "officialEvidence",
+      "currentSale"
     ],
     "revalidationQueries": [
       "\"실리콘스토리\" \"이중 밀폐 실리콘 큐브 6구\"",
@@ -41617,7 +41619,7 @@
     "revalidationResolved": false,
     "strict419Applied": true,
     "strict419Status": "추가 확인 중",
-    "revalidationState": "0~35개월 공식 연령 근거 추가 확인 필요",
+    "revalidationState": "구매 기능 확인 불가 · 공식 근거 추가 확인 필요",
     "canonicalProductId": "MASTER-0115"
   },
   {
@@ -41953,8 +41955,8 @@
     "kcType": "",
     "testInstitute": "",
     "saleUrls": [
-      "https://www.livingpick.com/shop/shopdetail.html?branduid=1989278",
       "https://www.kurly.com/goods/1000429275",
+      "https://www.livingpick.com/shop/shopdetail.html?branduid=1989278",
       "https://prod.danawa.com/info/?pcode=51823934",
       "https://blog.naver.com/PostView.naver?blogId=terrace5842&logNo=223702287696"
     ],
@@ -41970,17 +41972,17 @@
     "name": "이중밀폐 이유식큐브 6구",
     "status": "보류",
     "countryOfManufacture": "대한민국 🇰🇷",
-    "saleStatus": "현재 구매 가능",
+    "saleStatus": "구매 기능 확인 불가",
     "ageRange": "2~4개월",
     "ageEvidence": "공식 판매 페이지: 2~4개월",
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 구매 가능한 개별 판매 페이지와 연령 근거는 확인했다. 이 제품군에는 어린이제품 KC 번호를 일괄 적용하지 않고, 해당 법령의 제조국·제조사/수입사·안전제도 공식 근거를 추가 확인할 때까지 보류한다. https://www.livingpick.com/shop/shopdetail.html?branduid=1989278",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.kurly.com/goods/1000429275",
     "officialUrls": [
-      "https://www.livingpick.com/shop/shopdetail.html?branduid=1989278",
       "https://www.kurly.com/goods/1000429275",
+      "https://www.livingpick.com/shop/shopdetail.html?branduid=1989278",
       "https://prod.danawa.com/info/?pcode=51823934",
       "https://blog.naver.com/PostView.naver?blogId=terrace5842&logNo=223702287696"
     ],
@@ -42008,7 +42010,9 @@
     "revalidationMissingFields": [
       "manufacturerOrImporter",
       "countryOfManufacture",
-      "regulatoryRegime"
+      "regulatoryRegime",
+      "currentSale",
+      "officialEvidence"
     ],
     "revalidationQueries": [
       "\"인콕\" \"이중밀폐 이유식큐브 6구\"",
@@ -42077,7 +42081,7 @@
     "revalidationResolved": false,
     "strict419Applied": true,
     "strict419Status": "추가 확인 중",
-    "revalidationState": "법령별 비KC 공식 근거 추가 확인 필요",
+    "revalidationState": "구매 기능 확인 불가 · 공식 근거 추가 확인 필요",
     "canonicalProductId": "MASTER-0119"
   },
   {
@@ -42089,8 +42093,8 @@
     "kcType": "",
     "testInstitute": "",
     "saleUrls": [
-      "https://www.kurly.com/goods/1001764730",
       "https://jammuk.com/product/%EC%9E%BC%EB%A8%B9-%EC%8B%A4%EB%A6%AC%EC%BD%98-%EC%9D%B4%EC%9C%A0%EC%8B%9D%ED%81%90%EB%B8%8C/81/",
+      "https://www.kurly.com/goods/1001764730",
       "https://prod.danawa.com/info/?pcode=26458985"
     ],
     "estimatedRank": "미공개",
@@ -42111,11 +42115,11 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.kurly.com/goods/1001764730",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://jammuk.com/product/%EC%9E%BC%EB%A8%B9-%EC%8B%A4%EB%A6%AC%EC%BD%98-%EC%9D%B4%EC%9C%A0%EC%8B%9D%ED%81%90%EB%B8%8C/81/",
     "officialUrls": [
-      "https://www.kurly.com/goods/1001764730",
       "https://jammuk.com/product/%EC%9E%BC%EB%A8%B9-%EC%8B%A4%EB%A6%AC%EC%BD%98-%EC%9D%B4%EC%9C%A0%EC%8B%9D%ED%81%90%EB%B8%8C/81/",
+      "https://www.kurly.com/goods/1001764730",
       "https://prod.danawa.com/info/?pcode=26458985"
     ],
     "quality": "추가 확인 필요",
@@ -42245,14 +42249,14 @@
     "name": "실리콘 멀티큐브 6구",
     "status": "보류",
     "countryOfManufacture": "미확인 ❓",
-    "saleStatus": "현재 구매 가능",
+    "saleStatus": "구매 기능 확인 불가",
     "ageRange": "확인 중",
     "ageEvidence": "0~35개월 공식 연령 근거 없음",
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.kurly.com/goods/1001764731",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.kurly.com/goods/1001764731",
     "officialUrls": [
       "https://www.kurly.com/goods/1001764731",
       "https://www.fallcent.com/product/1gRd9aoFRpyuJV9bm2fDaCiKzLYdGB8s/",
@@ -42283,7 +42287,8 @@
     "revalidationMissingFields": [
       "officialAge",
       "countryOfManufacture",
-      "officialEvidence"
+      "officialEvidence",
+      "currentSale"
     ],
     "revalidationQueries": [
       "\"잼먹\" \"실리콘 멀티큐브 6구\"",
@@ -42432,7 +42437,7 @@
     "revalidationResolved": true,
     "strict419Applied": true,
     "strict419Status": "추가 확인 중",
-    "revalidationState": "0~35개월 공식 연령 근거 추가 확인 필요",
+    "revalidationState": "구매 기능 확인 불가 · 공식 근거 추가 확인 필요",
     "canonicalProductId": "MASTER-0121"
   },
   {
@@ -42653,8 +42658,9 @@
     "kcType": "",
     "testInstitute": "",
     "saleUrls": [
-      "https://www.kurly.com/goods/1000429275",
+      "https://mom-mom.net/shop/products/6a5a299419860f22a6133d58",
       "https://mom-mom.net/shop/products/132097820",
+      "https://www.kurly.com/goods/1000429275",
       "https://hearman3.mycafe24.com/2024/03/23/%ED%8D%BC%EA%B8%B0-%EC%9D%B4%EC%A4%91-%EB%B0%80%ED%8F%90-%EC%9D%B4%EC%9C%A0%EC%8B%9D-%ED%81%90%EB%B8%8C-6%EA%B5%AC-%EC%84%B8%ED%8A%B8-180ml-%ED%98%BC%ED%95%A9%EC%83%89%EC%83%81-4%EA%B0%9C/",
       "https://john4smitha.github.io/shopping/2024/05/17/%ED%8D%BC%EA%B8%B0-%ED%9B%84%EA%B8%B0-%EB%A7%8E%EC%9D%80-%EC%95%84%EC%9D%B4%ED%85%9C-10%EA%B0%9C.html"
     ],
@@ -42676,11 +42682,12 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.kurly.com/goods/1000429275",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://mom-mom.net/shop/products/6a5a299419860f22a6133d58",
     "officialUrls": [
-      "https://www.kurly.com/goods/1000429275",
+      "https://mom-mom.net/shop/products/6a5a299419860f22a6133d58",
       "https://mom-mom.net/shop/products/132097820",
+      "https://www.kurly.com/goods/1000429275",
       "https://hearman3.mycafe24.com/2024/03/23/%ED%8D%BC%EA%B8%B0-%EC%9D%B4%EC%A4%91-%EB%B0%80%ED%8F%90-%EC%9D%B4%EC%9C%A0%EC%8B%9D-%ED%81%90%EB%B8%8C-6%EA%B5%AC-%EC%84%B8%ED%8A%B8-180ml-%ED%98%BC%ED%95%A9%EC%83%89%EC%83%81-4%EA%B0%9C/",
       "https://john4smitha.github.io/shopping/2024/05/17/%ED%8D%BC%EA%B8%B0-%ED%9B%84%EA%B8%B0-%EB%A7%8E%EC%9D%80-%EC%95%84%EC%9D%B4%ED%85%9C-10%EA%B0%9C.html"
     ],
@@ -42847,8 +42854,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.wrapuppro.com/partner/view/srch_d6YknGVpAJ5JEN7",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.wrapuppro.com/partner/view/srch_d6YknGVpAJ5JEN7",
     "officialUrls": [
       "https://www.wrapuppro.com/partner/view/srch_d6YknGVpAJ5JEN7",
       "https://fallcent.com/product/BPkC8xbuXfHVSoMdLyEYJeWhOsCFURPB/"
@@ -43168,8 +43175,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://fallcent.com/product/0n5Atywf7vgeKnV983JAQUTaysZcYLCM/",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://fallcent.com/product/0n5Atywf7vgeKnV983JAQUTaysZcYLCM/",
     "officialUrls": [
       "https://fallcent.com/product/0n5Atywf7vgeKnV983JAQUTaysZcYLCM/",
       "https://kbay.co.kr/%EA%B7%B8%EB%A1%9C%EB%AF%B8%EB%AF%B8-ppsu-%EC%A0%96%EB%B3%91-%ED%8A%B8%EC%9C%88%ED%8C%A9-%EB%8F%97%EA%BC%BC%ED%99%94%EC%9D%B4%ED%8A%B8-300ml-1%EC%84%B8%ED%8A%B8-%EC%99%B8-%EA%B7%B8%EB%A1%9C/",
@@ -43798,8 +43805,8 @@
     "kcType": "",
     "testInstitute": "",
     "saleUrls": [
-      "https://kidikidi.elandmall.co.kr/i/item?itemNo=2209272720&lowerVendNo=LV21031240",
       "https://prod.danawa.com/info/?pcode=77318630",
+      "https://kidikidi.elandmall.co.kr/i/item?itemNo=2209272720&lowerVendNo=LV21031240",
       "https://www.enuri.com/detail.jsp?modelno=119055535"
     ],
     "estimatedRank": "미공개",
@@ -43814,17 +43821,17 @@
     "name": "PPSU 에잇벤트 170ml",
     "status": "보류",
     "countryOfManufacture": "대한민국 🇰🇷",
-    "saleStatus": "현재 구매 불가",
+    "saleStatus": "현재 구매 가능",
     "ageRange": "0개월이상",
     "ageEvidence": "공식 판매 페이지: 0개월이상",
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://kidikidi.elandmall.co.kr/i/item?itemNo=2209272720&lowerVendNo=LV21031240",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 구매 가능한 개별 판매 페이지와 연령 근거는 확인했다. 이 제품군에는 어린이제품 KC 번호를 일괄 적용하지 않고, 해당 법령의 제조국·제조사/수입사·안전제도 공식 근거를 추가 확인할 때까지 보류한다. https://prod.danawa.com/info/?pcode=77318630",
     "officialUrls": [
-      "https://kidikidi.elandmall.co.kr/i/item?itemNo=2209272720&lowerVendNo=LV21031240",
       "https://prod.danawa.com/info/?pcode=77318630",
+      "https://kidikidi.elandmall.co.kr/i/item?itemNo=2209272720&lowerVendNo=LV21031240",
       "https://www.enuri.com/detail.jsp?modelno=119055535"
     ],
     "quality": "추가 확인 필요",
@@ -43852,8 +43859,7 @@
       "manufacturerOrImporter",
       "officialEvidence",
       "countryOfManufacture",
-      "regulatoryRegime",
-      "currentSale"
+      "regulatoryRegime"
     ],
     "revalidationQueries": [
       "\"하이비\" \"PPSU 에잇벤트 170ml\"",
@@ -43898,7 +43904,7 @@
     "revalidationResolved": true,
     "strict419Applied": true,
     "strict419Status": "추가 확인 중",
-    "revalidationState": "현재 구매 불가 · 공식 근거 추가 확인 필요",
+    "revalidationState": "법령별 비KC 공식 근거 추가 확인 필요",
     "canonicalProductId": "MASTER-0131"
   },
   {
@@ -45364,8 +45370,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://m.edisoni.kr/goods/goods_view.php?goodsNo=630&mtn=10%5E%7C%5E%ED%83%80%EC%9E%84%EC%84%B8%EC%9D%BC%5E%7C%5Ey",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://m.edisoni.kr/goods/goods_view.php?goodsNo=630&mtn=10%5E%7C%5E%ED%83%80%EC%9E%84%EC%84%B8%EC%9D%BC%5E%7C%5Ey",
     "officialUrls": [
       "https://m.edisoni.kr/goods/goods_view.php?goodsNo=630&mtn=10%5E%7C%5E%ED%83%80%EC%9E%84%EC%84%B8%EC%9D%BC%5E%7C%5Ey",
       "https://www.elandmall.co.kr/i/item?itemNo=2206832586&lowerVendNo=LV21033354",
@@ -45582,8 +45588,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://fallcent.com/product/HWcR73HaLpoewjsVNlQz1E527xFDdTnm/",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://fallcent.com/product/HWcR73HaLpoewjsVNlQz1E527xFDdTnm/",
     "officialUrls": [
       "https://fallcent.com/product/HWcR73HaLpoewjsVNlQz1E527xFDdTnm/",
       "https://motherscorn.co.kr/product/%EC%8D%A8%EB%8B%88%ED%9D%A1%EC%B0%A9%EB%B3%BC-420ml/488/"
@@ -45676,8 +45682,8 @@
     "kcType": "",
     "testInstitute": "",
     "saleUrls": [
-      "https://fallcent.com/product/3HDU8pQmfPd5R0LKHrqDZCaATlOvxXtc/",
       "https://prod.danawa.com/info/?pcode=26457119",
+      "https://fallcent.com/product/3HDU8pQmfPd5R0LKHrqDZCaATlOvxXtc/",
       "https://42k.coindeskkorea.com/22319/",
       "https://fallcent.com/product/SJT1kCgdvJ4fjH5pGo1Yzhqb9n7kTNxB/",
       "https://tech-analysis.tistory.com/219",
@@ -45695,17 +45701,17 @@
     "name": "엘파 실리콘 흡착볼 세트",
     "status": "보류",
     "countryOfManufacture": "미확인 ❓",
-    "saleStatus": "현재 구매 불가",
+    "saleStatus": "현재 구매 가능",
     "ageRange": "확인 중",
     "ageEvidence": "0~35개월 공식 연령 근거 없음",
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://fallcent.com/product/3HDU8pQmfPd5R0LKHrqDZCaATlOvxXtc/",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://prod.danawa.com/info/?pcode=26457119",
     "officialUrls": [
-      "https://fallcent.com/product/3HDU8pQmfPd5R0LKHrqDZCaATlOvxXtc/",
       "https://prod.danawa.com/info/?pcode=26457119",
+      "https://fallcent.com/product/3HDU8pQmfPd5R0LKHrqDZCaATlOvxXtc/",
       "https://42k.coindeskkorea.com/22319/",
       "https://fallcent.com/product/SJT1kCgdvJ4fjH5pGo1Yzhqb9n7kTNxB/",
       "https://tech-analysis.tistory.com/219",
@@ -45737,8 +45743,7 @@
       "officialEvidence",
       "manufacturerOrImporter",
       "regulatoryRegime",
-      "officialAge",
-      "currentSale"
+      "officialAge"
     ],
     "revalidationQueries": [
       "\"베베락\" \"엘파 실리콘 흡착볼 세트\"",
@@ -45801,7 +45806,7 @@
     "revalidationResolved": false,
     "strict419Applied": true,
     "strict419Status": "추가 확인 중",
-    "revalidationState": "현재 구매 불가 · 공식 근거 추가 확인 필요",
+    "revalidationState": "0~35개월 공식 연령 근거 추가 확인 필요",
     "canonicalProductId": "MASTER-0143"
   },
   {
@@ -45838,8 +45843,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://fallcent.com/product/FScM6Nf0ovNeTzHuYqtW8DJOnUVs4hw3/",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://fallcent.com/product/FScM6Nf0ovNeTzHuYqtW8DJOnUVs4hw3/",
     "officialUrls": [
       "https://fallcent.com/product/FScM6Nf0ovNeTzHuYqtW8DJOnUVs4hw3/",
       "https://specs-review.tistory.com/126",
@@ -46097,8 +46102,8 @@
     "kcApplicable": "위생용품관리법 관리 대상",
     "kcNumber": "KC 번호 대신 위생용품 법정관리 정보 확인",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 구매 가능한 개별 판매 페이지와 연령 근거는 확인했다. 이 제품군에는 어린이제품 KC 번호를 일괄 적용하지 않고, 해당 법령의 제조국·제조사/수입사·안전제도 공식 근거를 추가 확인할 때까지 보류한다. https://nurimarket.co.kr/shop/item/1768458352",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 구매 가능한 개별 판매 페이지와 연령 근거는 확인했다. 이 제품군에는 어린이제품 KC 번호를 일괄 적용하지 않고, 해당 법령의 제조국·제조사/수입사·안전제도 공식 근거를 추가 확인할 때까지 보류한다. https://nurimarket.co.kr/shop/item/1768458352",
     "officialUrls": [
       "https://nurimarket.co.kr/shop/item/1768458352",
       "https://nurimarket.co.kr/shop/item.php?it_id=1768458352",
@@ -46393,8 +46398,8 @@
     "kcApplicable": "위생용품관리법 관리 대상",
     "kcNumber": "KC 번호 대신 위생용품 법정관리 정보 확인",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.bosomimall.co.kr/goods/goods_list.php?cateCd=001",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.bosomimall.co.kr/goods/goods_list.php?cateCd=001",
     "officialUrls": [
       "https://www.bosomimall.co.kr/goods/goods_list.php?cateCd=001",
       "https://www.enuri.com/detail.jsp?modelno=147086270",
@@ -47078,8 +47083,8 @@
     "kcApplicable": "위생용품관리법 관리 대상",
     "kcNumber": "KC 번호 대신 위생용품 법정관리 정보 확인",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.seoul.co.kr/news/newsView.php?id=20240213500069&wlog_tag3=naver",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://www.seoul.co.kr/news/newsView.php?id=20240213500069&wlog_tag3=naver",
     "officialUrls": [
       "https://www.seoul.co.kr/news/newsView.php?id=20240213500069&wlog_tag3=naver",
       "https://www.bebesup.co.kr/goods/view?no=443",
@@ -48159,8 +48164,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://fallcent.com/product/91NxqSGzcjsFeuU7fDVOl6bIhBMqHgoa/",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://fallcent.com/product/91NxqSGzcjsFeuU7fDVOl6bIhBMqHgoa/",
     "officialUrls": [
       "https://fallcent.com/product/91NxqSGzcjsFeuU7fDVOl6bIhBMqHgoa/",
       "https://toymiso.com/product/detail.html?product_no=9301&cate_no=1&display_group=3"
@@ -49912,8 +49917,8 @@
     "kcApplicable": "확인 필요",
     "kcNumber": "미확인",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://hongspapa.co.kr/?redirect=no",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 판매 페이지의 구매 가능 상태는 확인했으나 0~35개월 사용 근거를 확보하지 못해 보류한다. https://hongspapa.co.kr/?redirect=no",
     "officialUrls": [
       "https://hongspapa.co.kr/?redirect=no",
       "https://hongspapa.imweb.me/?idx=93",
@@ -50737,8 +50742,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F61865378830",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F61865378830",
     "officialUrls": [
       "https://nid.naver.com/nidlogin.login?url=https%3A%2F%2Fsearch.shopping.naver.com%2Fcatalog%2F61865378830",
       "https://search.shopping.naver.com/catalog/61865378830",
@@ -51040,8 +51045,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://construction.danawa.com/?pcode=21766733",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 구매 기능 확인 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://construction.danawa.com/?pcode=21766733",
     "officialUrls": [
       "https://construction.danawa.com/?pcode=21766733",
       "https://prod.danawa.com/info/?pcode=21766733",
@@ -51880,8 +51885,8 @@
     "kcApplicable": "KC 비대상",
     "kcNumber": "",
     "platform": "과거 누적 Master DB",
-    "checkedAt": "2026-12-31",
-    "reason": "2026-12-31 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.elandmall.co.kr/i/item?itemNo=2303024484",
+    "checkedAt": "2027-01-01",
+    "reason": "2027-01-01 개별 판매 페이지에서 현재 구매 불가 표식을 확인했으나 공식 판매 종료·단종 근거를 추가 검증할 때까지 보류한다. https://www.elandmall.co.kr/i/item?itemNo=2303024484",
     "officialUrls": [
       "https://www.elandmall.co.kr/i/item?itemNo=2303024484",
       "https://a.artechnic.co.kr/4782",
